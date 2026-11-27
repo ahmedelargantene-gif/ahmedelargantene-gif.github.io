@@ -66,7 +66,7 @@ ul.l{margin:14px 0 0;padding-inline-start:20px;padding-left:0}ul.l li{margin:6px
 .tags span{font-size:12.5px;font-weight:500;padding:3px 10px;border-radius:999px;background:var(--acbg);color:var(--ac)}
 .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 .links .btn{padding:9px 16px;font-size:14px}
-.priv{margin-top:18px;font-size:13.5px;color:var(--mute)}
+.bdg{display:inline-block;margin-inline-start:8px;padding:2px 9px;border-radius:99px;font-size:11.5px;font-weight:700;background:#e7f6ec;color:#17693a;vertical-align:middle}.bdg.d{background:#fff3dc;color:#8a5a00}.bdg.v{background:#eceff5;color:#4a5568}.vsl{margin-top:12px;padding:12px 14px;border:1px dashed var(--mute);border-radius:12px;font-size:13.5px;color:var(--mute);text-align:center}.sts{margin-top:14px;font-size:13.5px;color:var(--mute)}.priv{margin-top:18px;font-size:13.5px;color:var(--mute)}
 .win{border:1px solid var(--line);border-radius:14px;background:var(--sf);overflow:hidden;box-shadow:0 22px 46px -30px rgba(11,27,58,.4)}
 .bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--mute)}
 .bar i{width:9px;height:9px;border-radius:50%;background:var(--line)}
@@ -226,6 +226,7 @@ b_work:{en:'See our work',ar:'شاهد أعمالنا'},b_start:{en:'Start a pro
 c_h:{en:'Have a project in mind?',ar:'عندك مشروع في بالك؟'},c_p:{en:'Tell us what your business needs. We reply with a clear plan and price.',ar:'احكِ لنا ما يحتاجه عملك، وسنرد عليك بخطة واضحة وسعر.'},c_b:{en:'Message us on WhatsApp',ar:'راسلنا على واتساب'},
 f_loc:{en:'Alexandria, Egypt',ar:'الإسكندرية، مصر'},f_wa:{en:'WhatsApp',ar:'واتساب'},
 all:{en:'All',ar:'الكل'},details:{en:'View details',ar:'عرض التفاصيل'},tryd:{en:'Try the demo',ar:'جرب الديمو'},watch:{en:'Watch demo',ar:'شاهد العرض'},src:{en:'Source code',ar:'الكود المصدري'},close:{en:'Close',ar:'إغلاق'},
+st_prod:{en:'Production',ar:'نسخة إنتاج'},st_demo:{en:'Demo (sample data)',ar:'نسخة تجريبية (بيانات وهمية)'},st_both:{en:'Production + demo',ar:'إنتاج + تجريبي'},st_priv:{en:'Private',ar:'خاص'},vsoon:{en:'Video walkthrough: coming soon',ar:'فيديو الشرح: قريبًا'},
 privd:{en:'Private system with real data. Screenshots only.',ar:'نظام خاص ببيانات حقيقية. لقطات شاشة فقط.'},
 demo:{en:'Private demo on request',ar:'عرض خاص عند الطلب'},
 empty_t:{en:'We build company websites for businesses in every field. Tell us about your company and we will show you a plan and a design.',ar:'نصمم مواقع شركات لمختلف المجالات. احكِ لنا عن شركتك وسنعرض عليك خطة وتصميمًا.'},empty_b:{en:'Ask about a company website',ar:'اسأل عن موقع لشركتك'},
@@ -260,7 +261,10 @@ var IND=[
 var DEMOS=[
 {n:{en:'Aqarix',ar:'عقاركس'},k:{en:'Real estate system',ar:'نظام عقارات'},u:'https://aqarix-demo.vercel.app'},
 {n:{en:'Scrap Pro',ar:'سكراب برو'},k:{en:'Scrap trading ERP',ar:'نظام تجارة الخردة'},u:'https://scrap-erp-demo.vercel.app'},
-{n:{en:'Lamma',ar:'لمة'},k:{en:'Online marketplace',ar:'سوق إلكتروني'},u:'https://lamma-demo-beta.vercel.app'}];
+{n:{en:'Lamma',ar:'لمة'},k:{en:'Online marketplace',ar:'سوق إلكتروني'},u:'https://lamma-redesign.vercel.app'},
+{n:{en:'Axis ERP: Supermarket',ar:'أكسيس: سوبر ماركت'},k:{en:'Retail demo, sample data',ar:'نسخة تجريبية لسوبر ماركت'},u:'https://retail-supermarket-demo.vercel.app'},
+{n:{en:'Axis ERP: Cafe',ar:'أكسيس: كافيه'},k:{en:'Cafe demo, sample data',ar:'نسخة تجريبية لكافيه'},u:'https://retail-cafe-demo.vercel.app'},
+{n:{en:'Nike Concept',ar:'نايكي (تصميم مفاهيمي)'},k:{en:'Concept store, fake data',ar:'متجر مفاهيمي ببيانات وهمية'},u:'https://nike-concept-rouge.vercel.app'}];
 var FEAT=['aqarix','masar','aidoctor'];
 var CATS=[
 {id:'systems',n:{en:'Systems',ar:'الأنظمة'},subs:[['realestate',{en:'Real estate',ar:'عقارات'}],['restaurants',{en:'Restaurants and cafes',ar:'مطاعم وكافيهات'}],['retail',{en:'Retail',ar:'تجزئة'}],['trade',{en:'Trading and industry',ar:'تجارة وصناعة'}],['multi',{en:'Multi-business',ar:'أنشطة متعددة'}]]},
@@ -271,27 +275,27 @@ var P=[
 {id:'masar',c:'platforms',s:'education',t:'Masar',k:{en:'Online learning platform',ar:'منصة تعليم إلكتروني'},
  d:{en:'An Arabic learning platform where students follow a clear path, lesson by lesson, from the basics to a final project.',ar:'منصة تعليمية عربية يسير فيها الطالب في مسار واضح درسًا بعد درس، من الأساسيات حتى المشروع النهائي.'},
  l:{en:['Recorded lectures with protected video player','Instant-graded exams after every lecture','Step-by-step learning path with progress tracking','Admin panel to publish courses, lectures and exams'],ar:['محاضرات مسجلة بمشغل فيديو محمي','اختبارات تُصحح فورًا بعد كل محاضرة','مسار تعلم متدرج مع متابعة التقدم','لوحة إدارة لنشر الكورسات والمحاضرات والاختبارات']},
- tg:['Next.js','Supabase'],live:'https://masar-delta-five.vercel.app/',ll:{en:'Open platform',ar:'افتح المنصة'},vid:'masar.mp4',poster:'poster-masar.jpg'},
+ tg:['Next.js','Supabase'],st:'prod',live:'https://masar-delta-five.vercel.app/',ll:{en:'Open platform',ar:'افتح المنصة'},vid:'masar.mp4',poster:'poster-masar.jpg'},
 {id:'aqarix',c:'systems',s:'realestate',t:'Aqarix',k:{en:'Real estate management system',ar:'نظام إدارة عقارات'},
  d:{en:'A complete system for real estate companies. Each company gets its own separate workspace and data.',ar:'نظام متكامل لشركات العقارات. لكل شركة مساحة عمل وبيانات منفصلة تمامًا.'},
  l:{en:['Properties, units and clients','Sales, accounts and maintenance','Smart import of existing data','Separate workspace for every company'],ar:['العقارات والوحدات والعملاء','المبيعات والحسابات والصيانة','استيراد ذكي للبيانات الحالية','مساحة عمل منفصلة لكل شركة']},
- tg:['Multi-company','Reports'],demo:'https://aqarix-demo.vercel.app',live:'https://aqarix.vercel.app/',ll:{en:'Open system',ar:'افتح النظام'},vid:'aqarix.mp4',poster:'poster-aqarix.jpg'},
+ tg:['Multi-company','Reports'],st:'prod',demo:'https://aqarix-demo.vercel.app',live:'https://aqarix.vercel.app/',ll:{en:'Open system',ar:'افتح النظام'},vid:'aqarix.mp4',poster:'poster-aqarix.jpg'},
 {id:'aidoctor',c:'apps',s:'health',t:'AI Doctor',k:{en:'Health app with AI assistant',ar:'تطبيق صحي بمساعد ذكي'},
  d:{en:'A mobile health app that helps patients understand their health and reach a doctor quickly. Results are guidance only and never replace a doctor.',ar:'تطبيق صحي يساعد المريض على فهم حالته والوصول إلى طبيب بسرعة. النتائج إرشادية فقط ولا تغني عن الطبيب.'},
  l:{en:['X-ray and lab analysis with a report sent to a doctor','Medical AI assistant and doctors directory','Medicine information, nearby pharmacies and pulse measurement','Health tracking, emergency screen and reports','Admin portal to approve doctors and a doctor portal to review cases'],ar:['تحليل الأشعة والتحاليل مع تقرير يصل للطبيب','مساعد طبي بالذكاء الاصطناعي ودليل الأطباء','معلومات الأدوية وأقرب الصيدليات وقياس النبض','متابعة الصحة وشاشة طوارئ وتقارير','بوابة إدارة لاعتماد الأطباء وبوابة للطبيب لمراجعة الحالات']},
- tg:['Mobile app','AI'],live:'https://ai-doctor-rose.vercel.app/',ll:{en:'Open app',ar:'افتح التطبيق'},vid:'ai-doctor.mp4',poster:'poster-ai-doctor.jpg'},
+ tg:['Mobile app','AI'],st:'prod',live:'https://ai-doctor-eg.vercel.app/',ll:{en:'Open app',ar:'افتح التطبيق'},vid:'ai-doctor.mp4',poster:'poster-ai-doctor.jpg'},
 {id:'tazkarna',c:'platforms',s:'events',t:'Tazkarna',k:{en:'Event ticketing platform',ar:'منصة حجز تذاكر الفعاليات'},
  d:{en:'A platform for finding events and booking tickets, with QR tickets delivered instantly and tools for event organizers.',ar:'منصة للبحث عن الفعاليات وحجز التذاكر، مع تذكرة QR تصل فورًا وأدوات للمنظمين.'},
  l:{en:['Search events by city and category','QR ticket delivered to the phone','Organizer accounts and ticket tracking','Arabic and English'],ar:['بحث عن الفعاليات حسب المدينة والتصنيف','تذكرة QR تصل على الهاتف','حسابات للمنظمين ومتابعة التذاكر','عربي وإنجليزي']},
- tg:['Tickets','QR codes'],live:'https://tazkarna.vercel.app/',ll:{en:'Open platform',ar:'افتح المنصة'},im:[['tazkarna',{en:'Home page',ar:'الصفحة الرئيسية'}]]},
+ tg:['Tickets','QR codes'],st:'demo',vsoon:1,note:{en:'Test payments only. Sample events.',ar:'دفع تجريبي فقط. فعاليات تجريبية.'},live:'https://tazkarna.vercel.app/',ll:{en:'Open platform',ar:'افتح المنصة'},im:[['tazkarna',{en:'Home page',ar:'الصفحة الرئيسية'}]]},
 {id:'dwos',c:'platforms',s:'ai',t:'Digital Workforce OS',k:{en:'AI employees for businesses',ar:'موظفون بالذكاء الاصطناعي للشركات'},
  d:{en:'A platform that gives a company a team of AI employees, each with a defined job, working on content, customer replies and daily planning.',ar:'منصة تمنح الشركة فريقًا من الموظفين الأذكياء، لكل منهم وظيفة محددة، يعملون على المحتوى والرد على العملاء والتخطيط اليومي.'},
  l:{en:['12 AI employees, each for a different job','Daily proposals the owner approves with one tap','Automatic replies to customer messages and comments','Posts and stories for social pages'],ar:['12 موظفًا ذكيًا، لكل واحد وظيفة مختلفة','مقترحات يومية يوافق عليها المالك بضغطة واحدة','ردود تلقائية على رسائل العملاء والتعليقات','منشورات وقصص للصفحات الاجتماعية']},
- tg:['AI','Automation','SaaS'],priv:1,note:{en:'Available to companies on request.',ar:'متاح للشركات عند الطلب.'}},
+ tg:['AI','Automation','SaaS'],priv:1,vsoon:1,note:{en:'Available to companies on request.',ar:'متاح للشركات عند الطلب.'}},
 {id:'axis',c:'systems',s:'multi',t:'Axis ERP',k:{en:'Multi-tenant SaaS',ar:'نظام SaaS متعدد الأنشطة'},
  d:{en:'One platform that configures itself for each type of business. Every business gets its own isolated workspace and a 5-day free trial.',ar:'منصة واحدة تتهيأ تلقائيًا لكل نوع نشاط. كل نشاط له مساحة عمل معزولة وتجربة مجانية لمدة 5 أيام.'},
  l:{en:['Point of sale with table map and takeaway','Inventory, customers, suppliers and purchases','Treasury and business reports','Appointment booking for salons and offices','Owner panel to manage subscriptions'],ar:['نقطة بيع بخريطة طاولات وطلبات تيك أواي','المخزون والعملاء والموردون والمشتريات','الخزينة وتقارير النشاط','حجز المواعيد للصالونات والمكاتب','لوحة للمالك لإدارة الاشتراكات']},
- tg:['7+ business types','POS','Inventory'],live:'https://axis-erp-jade.vercel.app/',ll:{en:'Live preview',ar:'معاينة مباشرة'},
+ tg:['7+ business types','POS','Inventory'],st:'demo',vsoon:1,demo:'https://retail-supermarket-demo.vercel.app',note:{en:'Free 5-day trial. Demos use sample data.',ar:'تجربة مجانية 5 أيام. النسخ التجريبية ببيانات وهمية.'},live:'https://axis-erp-jade.vercel.app/',ll:{en:'Live preview',ar:'معاينة مباشرة'},
  im:[['axis-home',{en:'Landing page',ar:'الصفحة الرئيسية'}],['axis-types',{en:'Supported business types',ar:'أنواع الأنشطة المدعومة'}],['axis-pos',{en:'Point of sale with tables',ar:'نقطة البيع بالطاولات'}],['axis-menu',{en:'Product list',ar:'قائمة المنتجات'}]]},
 {id:'khorda',c:'systems',s:'trade',t:{en:'Scrap-trading ERP',ar:'نظام شركة تجارة الخردة'},k:{en:'Used daily with real data',ar:'يُستخدم يوميًا ببيانات حقيقية'},
  d:{en:'Runs the daily operation of a scrap-trading company, from buying at the yard to selling to factories and tracking every pound of profit.',ar:'يدير التشغيل اليومي لشركة تجارة خردة، من الشراء في الساحة حتى البيع للمصانع، مع تتبع كل جنيه من الربح.'},
@@ -311,17 +315,17 @@ var P=[
 {id:'lamma',c:'platforms',s:'ecommerce',t:'Lamma',k:{en:'Multi-vendor marketplace',ar:'سوق إلكتروني متعدد البائعين'},
  d:{en:'A marketplace where every seller has a store and buyers check out once for items from different sellers. Mobile first, in Arabic and English.',ar:'سوق إلكتروني لكل بائع فيه متجره، ويشتري العميل من عدة بائعين في طلب واحد. مصمم للموبايل أولًا بالعربي والإنجليزي.'},
  l:{en:['Unified cart across sellers, cash on delivery','Coupon codes and promotions','Shipping rates per governorate','Wishlist, search and categories','Seller admin panel'],ar:['سلة موحدة بين البائعين والدفع عند الاستلام','أكواد خصم وعروض','أسعار شحن لكل محافظة','المفضلة والبحث والتصنيفات','لوحة إدارة للبائع']},
- tg:['Next.js','Supabase','Vercel'],demo:'https://lamma-demo-beta.vercel.app',live:'https://lamma-store.vercel.app/',ll:{en:'Live preview',ar:'معاينة مباشرة'},
+ tg:['Next.js','Supabase','Vercel'],st:'both',note:{en:'Store: live version, cash on delivery. Demo: test card checkout, no real payment.',ar:'المتجر: النسخة الفعلية بالدفع عند الاستلام. التجريبي: دفع ببطاقة تجريبية بدون دفع حقيقي.'},demo:'https://lamma-redesign.vercel.app',live:'https://lamma-store.vercel.app/',ll:{en:'Live store',ar:'المتجر الفعلي'},
  im:[['lamma-home',{en:'Home',ar:'الرئيسية'}],['lamma-products',{en:'Products',ar:'المنتجات'}],['lamma-shipping',{en:'Shipping rates',ar:'أسعار الشحن'}],['lamma-coupons',{en:'Coupons',ar:'الكوبونات'}]]},
 {id:'mal3aby',c:'platforms',s:'community',t:'Mal3aby',k:{en:'Football community platform',ar:'منصة مجتمع كرة القدم'},
  d:{en:'A social platform for Egyptian football: players, coaches, photographers and pitches in one place.',ar:'منصة اجتماعية لكرة القدم المصرية تجمع اللاعبين والمدربين والمصورين والملاعب في مكان واحد.'},
- l:{en:['Social feed and stories','Leagues and tournaments with team registration','Direct chat with voice notes','Notifications and admin dashboard'],ar:['خلاصة اجتماعية وقصص','دوريات وبطولات مع تسجيل الفرق','محادثة مباشرة مع رسائل صوتية','إشعارات ولوحة إدارة']},
- tg:['Social','Real-time chat','Admin panel'],live:'https://mal3aby-eight.vercel.app/',ll:{en:'Live preview',ar:'معاينة مباشرة'},
+ l:{en:['Social feed and stories','Leagues and tournaments with team registration and payment proof','Stadium and photographer booking requests','Direct chat with voice notes','Notifications and admin dashboard'],ar:['خلاصة اجتماعية وقصص','دوريات وبطولات مع تسجيل الفرق وإثبات الدفع','طلبات حجز الملاعب والمصورين','محادثة مباشرة مع رسائل صوتية','إشعارات ولوحة إدارة']},
+ tg:['Social','Real-time chat','Admin panel'],st:'prod',vsoon:1,live:'https://mal3aby-eight.vercel.app/',ll:{en:'Open platform',ar:'افتح المنصة'},
  im:[['mal-feed',{en:'Home feed',ar:'الصفحة الرئيسية'}],['mal-leagues',{en:'Leagues',ar:'الدوريات'}],['mal-admin',{en:'Admin dashboard',ar:'لوحة الإدارة'}]]},
 {id:'nikeconcept',c:'websites',t:'Nike Concept Store',k:{en:'Independent concept redesign, not affiliated with Nike',ar:'تصميم مفاهيمي مستقل، غير تابع لنايكي'},
  d:{en:'A portfolio concept that reimagines a sportswear brand storefront. It is an independent design study, not affiliated with or endorsed by Nike, Inc. All photography is AI-generated and nothing is for sale.',ar:'نموذج أعمال يعيد تخيل متجر علامة رياضية. هذه دراسة تصميم مستقلة وغير تابعة لشركة نايكي ولا معتمدة منها. كل الصور مولدة بالذكاء الاصطناعي ولا يوجد أي منتج للبيع.'},
  l:{en:['Full-screen hero with animated typography','Latest drops grid with quick add and cart counter','Collection feature and animated stats','Membership block and full footer','Responsive down to mobile'],ar:['هيرو بملء الشاشة وكتابة متحركة','شبكة أحدث المنتجات مع إضافة سريعة وعداد للسلة','قسم كوليكشن وإحصائيات متحركة','قسم عضوية وفوتر كامل','متجاوب حتى شاشات الموبايل']},
- tg:['Concept','Design study','Front-end only'],live:'https://nike-concept-rouge.vercel.app',ll:{en:'Open concept site',ar:'افتح موقع النموذج'},priv:1,note:{en:'Fake-data sandbox: working cart and checkout, no real payment, nothing for sale',ar:'تجربة ببيانات وهمية: سلة ودفع شغالين من غير دفع حقيقي ولا بيع فعلي'},im:[['nike-home',{en:'Concept home page',ar:'الصفحة الرئيسية للنموذج'}]]},
+ tg:['Concept','Design study','Front-end only'],live:'https://nike-concept-rouge.vercel.app',ll:{en:'Open concept site',ar:'افتح موقع النموذج'},st:'demo',note:{en:'Fake-data sandbox: working cart and checkout, no real payment, nothing for sale',ar:'تجربة ببيانات وهمية: سلة ودفع شغالين من غير دفع حقيقي ولا بيع فعلي'},im:[['nike-home',{en:'Concept home page',ar:'الصفحة الرئيسية للنموذج'}]]},
 {id:'bankqa',c:'ai',t:'Bank QA Automation',k:{en:'Test automation and CI/CD',ar:'اختبار آلي وCI/CD'},
  d:{en:'Automated tests for a demo banking application, run by a pipeline that publishes a public report after every push.',ar:'اختبارات آلية لتطبيق بنكي تجريبي، يشغلها خط عمل ينشر تقريرًا عامًا بعد كل رفع للكود.'},
  l:{en:['Browser tests with Playwright and the Page Object Model','Data-driven API tests with pytest and requests','GitHub Actions pipeline with a live HTML report'],ar:['اختبارات المتصفح بـ Playwright ونمط Page Object','اختبارات API مبنية على البيانات بـ pytest','خط عمل GitHub Actions مع تقرير HTML مباشر']},
@@ -334,7 +338,7 @@ var P=[
 {id:'beach',c:'ai',t:{en:'Beach-cleaning robot',ar:'روبوت تنظيف الشواطئ'},k:{en:'Robotics and embedded systems',ar:'روبوتات وأنظمة مدمجة'},
  d:{en:'Waste left on beaches harms the sea and the people who use it. This robot cleans a defined area of sand by itself, with no manual effort.',ar:'المخلفات على الشواطئ تضر بالبحر ومرتاديه. هذا الروبوت ينظف مساحة محددة من الرمال وحده دون مجهود يدوي.'},lh:{en:'How it works',ar:'طريقة العمل'},
  l:{en:['The operator sets the cleaning area through a website','The robot covers the area in a zigzag pattern','Front scoops dig into the sand and lift the waste','Collected waste is dropped into an onboard box'],ar:['المشغّل يحدد منطقة التنظيف من خلال موقع','يغطي الروبوت المنطقة بنمط متعرج','مجارف أمامية تغوص في الرمال وترفع المخلفات','تُفرغ المخلفات في صندوق على الروبوت']},
- tg:['Website control','Zigzag coverage','Embedded'],vid:'beach-cleaning-robot.mp4'},
+ tg:['Website control','Zigzag coverage','Embedded'],live:'https://beachcleaning.vercel.app/',ll:{en:'Open control website',ar:'افتح موقع التحكم'},vid:'beach-cleaning-robot.mp4'},
 {id:'sign',c:'ai',t:{en:'Sign language to speech',ar:'من لغة الإشارة إلى كلام'},k:{en:'AI and Raspberry Pi',ar:'ذكاء اصطناعي وRaspberry Pi'},
  d:{en:'People who are deaf or mute are often not understood by those who do not know sign language. This system recognizes their gestures and turns them into words anyone can read or hear.',ar:'كثيرًا ما لا يفهم الناس لغة الإشارة لدى الصم والبكم. يتعرف هذا النظام على الإشارات ويحولها إلى كلمات يقرؤها أو يسمعها الجميع.'},lh:{en:'How it works',ar:'طريقة العمل'},
  l:{en:['MediaPipe tracks the hand movements of the signer','The system recognizes each gesture and translates it into words','The words are shown on a screen','They are also spoken aloud through a speaker','Runs on a Raspberry Pi'],ar:['MediaPipe يتتبع حركة يدي المتحدث بالإشارة','يتعرف النظام على كل إشارة ويترجمها إلى كلمات','تظهر الكلمات على الشاشة','وتُنطق أيضًا عبر سماعة','يعمل على Raspberry Pi']},
@@ -354,25 +358,28 @@ function applyStatic(){
  document.getElementById('prc').innerHTML=PR.map(function(x){var pr=x.p?'<div class="prfrom">'+T.pr_from[L]+'</div><div class="price"><span dir="ltr">'+x.p+'</span><small>'+T.pr_egp[L]+'</small></div>':'<div class="prfrom">&nbsp;</div><div class="price" style="font-size:21px">'+g(x.q)+'</div>';return'<div class="pc"><i translate="no">'+x.i+'</i><h3>'+g(x.n)+'</h3>'+pr+'<ul class="l">'+x.l[L].map(function(y){return'<li>'+B(y)+'</li>'}).join('')+'</ul><a class="btn p" href="https://wa.me/201207178123?text='+x.wa+'" target="_blank" rel="noopener">'+T.pr_cta[L]+'</a></div>'}).join('');
  document.getElementById('steps').innerHTML=STEPS.map(function(x,i){return'<div><b>'+(L==='ar'?'الخطوة ':'Step ')+(i+1)+'</b><h3>'+g(x[0])+'</h3><p>'+g(x[1])+'</p></div>'}).join('');
 }
+function stH(p){var k=p.st||(p.priv?'priv':'');if(!k)return'';return'<span class="bdg '+(k==='demo'?'d':k==='priv'?'v':'')+'">'+T['st_'+k][L]+'</span>'}
 function tagsH(p){return'<div class="tags" translate="no">'+p.tg.map(function(x){return'<span>'+x+'</span>'}).join('')+'</div>'}
 function lisH(p){var a=p.l[L];return a.length?(p.lh?'<div style="font-weight:700;margin-top:14px">'+g(p.lh)+'</div>':'')+'<ul class="l">'+a.map(function(x){return'<li>'+B(x)+'</li>'}).join('')+'</ul>':''}
 function linksH(p){var h='';if(p.live||p.repo||p.demo){h='<div class="links">';if(p.demo)h+='<a class="btn p" href="'+p.demo+'" target="_blank" rel="noopener">'+T.tryd[L]+'</a>';if(p.live)h+='<a class="btn p" href="'+p.live+'">'+g(p.ll)+'</a>';if(p.repo)h+='<a class="btn" href="'+p.repo+'">'+T.src[L]+'</a>';h+='</div>'}
- if(p.priv)h+='<div class="priv">'+(p.note?g(p.note):T.privd[L])+'</div>';return h}
+ if(p.priv||p.note)h+='<div class="priv">'+(p.note?g(p.note):T.privd[L])+'</div>';return h}
 function mediaH(p){
  var bar=p.live?p.live.replace('https://','').replace(/\/$/,''):(p.vid?T.bar_demo[L]:(p.im?T.bar_shots[L]:T.bar_over[L]));
  var h='<div class="win"><div class="bar" style="direction:ltr"><i></i><i></i><i></i><em>'+bar+'</em></div>';
  if(p.im)h+='<div class="shot"><img src="'+I+p.im[0][0]+'.jpg" alt="'+g(p.im[0][1])+'"></div>'+(p.im.length>1?'<div class="th">'+p.im.map(function(x,i){return'<button type="button" class="'+(i?'':'on')+'" data-s="'+I+x[0]+'.jpg" data-a="'+g(x[1])+'"><img src="'+I+x[0]+'.jpg" alt="'+g(x[1])+'" loading="lazy"></button>'}).join('')+'</div>':'');
+ if(p.im&&p.vid)h+='<div class="shot" style="margin-top:10px"><video controls preload="none" playsinline'+(p.poster?' poster="'+I+p.poster+'"':'')+' src="'+V+p.vid+'"></video></div>';
  else if(p.vid)h+='<div class="shot"><video controls preload="none" playsinline'+(p.poster?' poster="'+I+p.poster+'"':'')+' src="'+V+p.vid+'"></video></div>';
  else if(p.panel)h+='<div class="panel">'+p.panel.map(function(x){return'<div><span>'+g(x[0])+'</span><b>'+g(x[1])+'</b></div>'}).join('')+'</div>';
- else h+='<div class="shot" style="background:linear-gradient(135deg,var(--dk),#1546b8);color:#fff"><div class="soon" style="display:block;color:#fff;font:800 24px Sora">'+g(p.t)+'<div style="font:400 14px DM Sans;margin-top:8px;color:#c9d8f7">'+T.demo[L]+'</div></div></div>';
+ else if(!p.im)h+='<div class="shot" style="background:linear-gradient(135deg,var(--dk),#1546b8);color:#fff"><div class="soon" style="display:block;color:#fff;font:800 24px Sora">'+g(p.t)+'<div style="font:400 14px DM Sans;margin-top:8px;color:#c9d8f7">'+T.demo[L]+'</div></div></div>';
+ if(p.vsoon&&!p.vid)h+='<div class="vsl">'+T.vsoon[L]+'</div>';
  return h+'</div>'}
 function cardH(p){
  var m=p.poster?'<div class="cm"><img src="'+I+p.poster+'" alt="" loading="lazy"><span class="play">'+T.watch[L]+'</span></div>':p.im?'<div class="cm"><img src="'+I+p.im[0][0]+'.jpg" alt="" loading="lazy"></div>':'<div class="cm g"><b>'+g(p.t)+'</b>'+(p.vid?'<span class="play">'+T.watch[L]+'</span>':'')+'</div>';
  var d=g(p.d),short=L==='ar'?d.split('. ')[0]:d.split('. ')[0].replace(/\.$/,'')+'.';
- return'<button type="button" class="card" data-id="'+p.id+'">'+m+'<div class="cb"><div class="kind">'+B(g(p.k))+'</div><h3>'+g(p.t)+'</h3><p>'+B(short)+'</p><span class="more">'+T.details[L]+'</span>'+(p.demo?'<span class="tdm" data-demo="'+p.demo+'" role="link">'+T.tryd[L]+' ↗</span>':'')+'</div></button>'}
+ return'<button type="button" class="card" data-id="'+p.id+'">'+m+'<div class="cb"><div class="kind">'+B(g(p.k))+stH(p)+'</div><h3>'+g(p.t)+'</h3><p>'+B(short)+'</p><span class="more">'+T.details[L]+'</span>'+(p.demo?'<span class="tdm" data-demo="'+p.demo+'" role="link">'+T.tryd[L]+' ↗</span>':'')+'</div></button>'}
 function renderTop(){
  document.getElementById('feat').innerHTML=FEAT.map(function(id){var p=P.filter(function(x){return x.id===id})[0];
-  return'<div class="feat"><div><div class="kind">'+B(g(p.k))+'</div><h3>'+g(p.t)+'</h3><p>'+B(g(p.d))+'</p>'+lisH(p)+tagsH(p)+'<div class="links"><button type="button" class="btn p card" data-id="'+p.id+'" style="flex-direction:row;display:inline-block;overflow:visible;box-shadow:none">'+T.more_w[L]+'</button></div></div><div class="fm">'+mediaH(p)+'</div></div>'}).join('');
+  return'<div class="feat"><div><div class="kind">'+B(g(p.k))+stH(p)+'</div><h3>'+g(p.t)+'</h3><p>'+B(g(p.d))+'</p>'+lisH(p)+tagsH(p)+'<div class="links"><button type="button" class="btn p card" data-id="'+p.id+'" style="flex-direction:row;display:inline-block;overflow:visible;box-shadow:none">'+T.more_w[L]+'</button></div></div><div class="fm">'+mediaH(p)+'</div></div>'}).join('');
  document.getElementById('ind').innerHTML=IND.map(function(x){return'<button type="button" class="it" data-ic="'+x[1]+'" data-is="'+x[2]+'"><h3>'+g(x[3])+'</h3><p>'+g(x[4])+'</p><span class="more">'+T.see_work[L]+'</span></button>'}).join('');
  document.getElementById('dm').innerHTML=DEMOS.map(function(x){return'<a class="dc" href="'+x.u+'" target="_blank" rel="noopener"><div class="kind">'+g(x.k)+'</div><h3>'+g(x.n)+'</h3><div class="bar2" style="direction:ltr">'+x.u.replace('https://','')+'</div><span class="btn p">'+T.open_demo[L]+'</span></a>'}).join('')}
 function renderWork(){
@@ -394,7 +401,7 @@ document.addEventListener('click',function(e){
  if(t=e.target.closest('[data-sub]')){sub=t.dataset.sub;renderWork();return}
  if(t=e.target.closest('[data-demo]')){window.open(t.dataset.demo,'_blank','noopener');return}
  var c=e.target.closest('.card');
- if(c){var p=P.filter(function(x){return x.id===c.dataset.id})[0];dg.innerHTML='<div class="dh"><div><div class="kind">'+g(p.k)+'</div><h3>'+g(p.t)+'</h3></div><button class="x" type="button" aria-label="'+T.close[L]+'" data-x="1">×</button></div><div class="db"><div><p>'+B(g(p.d))+'</p>'+lisH(p)+tagsH(p)+linksH(p)+'</div><div>'+mediaH(p)+'</div></div>';dg.setAttribute('dir',document.documentElement.dir);dg.showModal();return}
+ if(c){var p=P.filter(function(x){return x.id===c.dataset.id})[0];dg.innerHTML='<div class="dh"><div><div class="kind">'+g(p.k)+stH(p)+'</div><h3>'+g(p.t)+'</h3></div><button class="x" type="button" aria-label="'+T.close[L]+'" data-x="1">×</button></div><div class="db"><div><p>'+B(g(p.d))+'</p>'+lisH(p)+tagsH(p)+linksH(p)+'</div><div>'+mediaH(p)+'</div></div>';dg.setAttribute('dir',document.documentElement.dir);dg.showModal();return}
  if(e.target.closest('[data-x]')||e.target===dg){closeDg();return}
  var b=e.target.closest('.th button');
  if(b){var m=b.closest('.win').querySelector('.shot img');m.src=b.dataset.s;m.alt=b.dataset.a;b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on')}
