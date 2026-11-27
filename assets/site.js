@@ -89,7 +89,7 @@ var P=[
 {id:'axis',c:'systems',s:'multi',t:'Axis ERP',k:{en:'Multi-tenant SaaS',ar:'نظام SaaS متعدد الأنشطة'},
  d:{en:'One platform that configures itself for each type of business. Every business gets its own isolated workspace and a 5-day free trial.',ar:'منصة واحدة تتهيأ تلقائيًا لكل نوع نشاط. كل نشاط له مساحة عمل معزولة وتجربة مجانية لمدة 5 أيام.'},
  l:{en:['Point of sale with table map and takeaway','Inventory, customers, suppliers and purchases','Treasury and business reports','Appointment booking for salons and offices','Owner panel to manage subscriptions'],ar:['نقطة بيع بخريطة طاولات وطلبات تيك أواي','المخزون والعملاء والموردون والمشتريات','الخزينة وتقارير النشاط','حجز المواعيد للصالونات والمكاتب','لوحة للمالك لإدارة الاشتراكات']},
- tg:['7+ business types','POS','Inventory'],st:'demo',vid:'axis-erp.mp4',poster:'poster-axis.jpg',demo:'https://retail-supermarket-demo.vercel.app',note:{en:'Free 5-day trial. Demos use sample data.',ar:'تجربة مجانية 5 أيام. النسخ التجريبية ببيانات وهمية.'},live:'https://axis-erp-jade.vercel.app/',ll:{en:'Live preview',ar:'معاينة مباشرة'},
+ tg:['7+ business types','POS','Inventory'],st:'demo',vid:'axis-erp.mp4',poster:'poster-axis.jpg',vid2:['axis-supermarket.mp4','poster-axis-supermarket.jpg',{en:'Supermarket POS demo',ar:'عرض نقطة بيع السوبر ماركت'}],demo:'https://retail-supermarket-demo.vercel.app',note:{en:'Free 5-day trial. Demos use sample data.',ar:'تجربة مجانية 5 أيام. النسخ التجريبية ببيانات وهمية.'},live:'https://axis-erp-jade.vercel.app/',ll:{en:'Live preview',ar:'معاينة مباشرة'},
  im:[['axis-home',{en:'Landing page',ar:'الصفحة الرئيسية'}],['axis-types',{en:'Supported business types',ar:'أنواع الأنشطة المدعومة'}],['axis-pos',{en:'Point of sale with tables',ar:'نقطة البيع بالطاولات'}],['axis-menu',{en:'Product list',ar:'قائمة المنتجات'}]]},
 {id:'khorda',c:'systems',s:'trade',t:{en:'Scrap-trading ERP',ar:'نظام شركة تجارة الخردة'},k:{en:'Used daily with real data',ar:'يُستخدم يوميًا ببيانات حقيقية'},
  d:{en:'Runs the daily operation of a scrap-trading company, from buying at the yard to selling to factories and tracking every pound of profit.',ar:'يدير التشغيل اليومي لشركة تجارة خردة، من الشراء في الساحة حتى البيع للمصانع، مع تتبع كل جنيه من الربح.'},
@@ -175,6 +175,7 @@ function mediaH(p){
  else if(p.vid)h+='<div class="shot"><video controls preload="none" playsinline'+(p.poster?' poster="'+I+p.poster+'"':'')+' src="'+V+p.vid+'"></video></div>';
  else if(p.panel)h+='<div class="panel">'+p.panel.map(function(x){return'<div><span>'+g(x[0])+'</span><b>'+g(x[1])+'</b></div>'}).join('')+'</div>';
  else if(!im)h+='<div class="shot" style="background:linear-gradient(135deg,var(--dk),#1546b8);color:#fff"><div class="soon" style="display:block;color:#fff;font:800 24px Sora">'+g(p.t)+'<div style="font:400 14px DM Sans;margin-top:8px;color:#c9d8f7">'+T.demo[L]+'</div></div></div>';
+ if(p.vid2)h+='<div style="font-weight:700;margin:14px 0 8px;padding:0 4px">'+g(p.vid2[2])+'</div><div class="shot"><video controls preload="none" playsinline poster="'+I+p.vid2[1]+'" src="'+V+p.vid2[0]+'"></video></div>';
  if(p.vsoon&&!p.vid)h+='<div class="vsl">'+T.vsoon[L]+'</div>';
  return h+'</div>'}
 function cardH(p){
