@@ -85,7 +85,7 @@ ul.l{margin:14px 0 0;padding-inline-start:20px;padding-left:0}ul.l li{margin:6px
 .play{position:absolute;inset-inline-end:12px;bottom:12px;background:#fff;color:var(--dk);font-size:12.5px;font-weight:700;padding:4px 12px;border-radius:999px}
 .cb{padding:20px 22px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
 .cb h3{font-size:19px}.cb p{margin:0;color:var(--mute);font-size:14.5px}
-.cb .more{margin-top:auto;padding-top:12px;font-weight:700;font-size:14px;color:var(--ac)}
+.cb .tdm{margin-top:10px;display:inline-block;align-self:flex-start;padding:7px 14px;border-radius:10px;background:var(--ac);color:#fff;font-weight:700;font-size:13px}.cb .more{margin-top:auto;padding-top:12px;font-weight:700;font-size:14px;color:var(--ac)}
 .sub{font:800 20px Sora;margin:56px 0 20px}
 .sub:first-of-type{margin-top:0}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
@@ -182,7 +182,7 @@ s3n:{en:'03 AI and robotics',ar:'03 الذكاء الاصطناعي والروب
 s4n:{en:'04 How we work',ar:'04 طريقة العمل'},s4h:{en:'From idea to a live product',ar:'من الفكرة إلى منتج يعمل'},
 c_h:{en:'Have a project in mind?',ar:'عندك مشروع في بالك؟'},c_p:{en:'Tell us what your business needs. We reply with a clear plan and price.',ar:'احكِ لنا ما يحتاجه عملك، وسنرد عليك بخطة واضحة وسعر.'},c_b:{en:'Message us on WhatsApp',ar:'راسلنا على واتساب'},
 f_loc:{en:'Alexandria, Egypt',ar:'الإسكندرية، مصر'},f_wa:{en:'WhatsApp',ar:'واتساب'},
-all:{en:'All',ar:'الكل'},details:{en:'View details',ar:'عرض التفاصيل'},watch:{en:'Watch demo',ar:'شاهد العرض'},src:{en:'Source code',ar:'الكود المصدري'},close:{en:'Close',ar:'إغلاق'},
+all:{en:'All',ar:'الكل'},details:{en:'View details',ar:'عرض التفاصيل'},tryd:{en:'Try the demo',ar:'جرب الديمو'},watch:{en:'Watch demo',ar:'شاهد العرض'},src:{en:'Source code',ar:'الكود المصدري'},close:{en:'Close',ar:'إغلاق'},
 privd:{en:'Private system with real data. Screenshots only.',ar:'نظام خاص ببيانات حقيقية. لقطات شاشة فقط.'},
 demo:{en:'Private demo on request',ar:'عرض خاص عند الطلب'},
 empty_t:{en:'We build company websites for businesses in every field. Tell us about your company and we will show you a plan and a design.',ar:'نصمم مواقع شركات لمختلف المجالات. احكِ لنا عن شركتك وسنعرض عليك خطة وتصميمًا.'},empty_b:{en:'Ask about a company website',ar:'اسأل عن موقع لشركتك'},
@@ -213,10 +213,10 @@ var P=[
 {id:'aqarix',c:'systems',s:'realestate',t:'Aqarix',k:{en:'Real estate management system',ar:'نظام إدارة عقارات'},
  d:{en:'A complete system for real estate companies. Each company gets its own separate workspace and data.',ar:'نظام متكامل لشركات العقارات. لكل شركة مساحة عمل وبيانات منفصلة تمامًا.'},
  l:{en:['Properties, units and clients','Sales, accounts and maintenance','Smart import of existing data','Separate workspace for every company'],ar:['العقارات والوحدات والعملاء','المبيعات والحسابات والصيانة','استيراد ذكي للبيانات الحالية','مساحة عمل منفصلة لكل شركة']},
- tg:['Multi-company','Reports'],live:'https://aqarix.vercel.app/',ll:{en:'Open system',ar:'افتح النظام'},vid:'aqarix.mp4',poster:'poster-aqarix.jpg'},
+ tg:['Multi-company','Reports'],demo:'https://aqarix-demo.vercel.app',live:'https://aqarix.vercel.app/',ll:{en:'Open system',ar:'افتح النظام'},vid:'aqarix.mp4',poster:'poster-aqarix.jpg'},
 {id:'aidoctor',c:'apps',s:'health',t:'AI Doctor',k:{en:'Health app with AI assistant',ar:'تطبيق صحي بمساعد ذكي'},
  d:{en:'A mobile health app that helps patients understand their health and reach a doctor quickly. Results are guidance only and never replace a doctor.',ar:'تطبيق صحي يساعد المريض على فهم حالته والوصول إلى طبيب بسرعة. النتائج إرشادية فقط ولا تغني عن الطبيب.'},
- l:{en:['X-ray and lab analysis with a report sent to a doctor','Medical AI assistant and doctors directory','Pharmacy orders and pulse measurement','Health tracking, emergency screen and reports','Admin portal to approve doctors and a doctor portal to review cases'],ar:['تحليل الأشعة والتحاليل مع تقرير يصل للطبيب','مساعد طبي بالذكاء الاصطناعي ودليل الأطباء','طلب الأدوية وقياس النبض','متابعة الصحة وشاشة طوارئ وتقارير','بوابة إدارة لاعتماد الأطباء وبوابة للطبيب لمراجعة الحالات']},
+ l:{en:['X-ray and lab analysis with a report sent to a doctor','Medical AI assistant and doctors directory','Medicine information, nearby pharmacies and pulse measurement','Health tracking, emergency screen and reports','Admin portal to approve doctors and a doctor portal to review cases'],ar:['تحليل الأشعة والتحاليل مع تقرير يصل للطبيب','مساعد طبي بالذكاء الاصطناعي ودليل الأطباء','معلومات الأدوية وأقرب الصيدليات وقياس النبض','متابعة الصحة وشاشة طوارئ وتقارير','بوابة إدارة لاعتماد الأطباء وبوابة للطبيب لمراجعة الحالات']},
  tg:['Mobile app','AI'],live:'https://ai-doctor-rose.vercel.app/',ll:{en:'Open app',ar:'افتح التطبيق'},vid:'ai-doctor.mp4',poster:'poster-ai-doctor.jpg'},
 {id:'tazkarna',c:'platforms',s:'events',t:'Tazkarna',k:{en:'Event ticketing platform',ar:'منصة حجز تذاكر الفعاليات'},
  d:{en:'A platform for finding events and booking tickets, with QR tickets delivered instantly and tools for event organizers.',ar:'منصة للبحث عن الفعاليات وحجز التذاكر، مع تذكرة QR تصل فورًا وأدوات للمنظمين.'},
@@ -234,7 +234,7 @@ var P=[
 {id:'khorda',c:'systems',s:'trade',t:{en:'Scrap-trading ERP',ar:'نظام شركة تجارة الخردة'},k:{en:'Used daily with real data',ar:'يُستخدم يوميًا ببيانات حقيقية'},
  d:{en:'Runs the daily operation of a scrap-trading company, from buying at the yard to selling to factories and tracking every pound of profit.',ar:'يدير التشغيل اليومي لشركة تجارة خردة، من الشراء في الساحة حتى البيع للمصانع، مع تتبع كل جنيه من الربح.'},
  l:{en:['Purchases from dealers and sales to factories with automatic profit','Trip tracking from pickup to delivery','Treasury, expenses, payroll and investor accounts','Monthly financial reports and account statements','Manager and employee permissions'],ar:['مشتريات من التجار ومبيعات للمصانع مع حساب الربح تلقائيًا','تتبع الرحلات من الاستلام حتى التسليم','الخزينة والمصروفات والرواتب وحسابات المستثمرين','تقارير مالية شهرية وكشوف حسابات','صلاحيات للمدير والموظفين']},
- tg:['Firebase','Real-time data','Role-based access'],priv:1,
+ tg:['Firebase','Real-time data','Role-based access'],priv:1,demo:'https://scrap-erp-demo.vercel.app',
  im:[['khorda-dash',{en:'Dashboard',ar:'لوحة التحكم'}],['khorda-purchase',{en:'Purchase and sale entry',ar:'إدخال الشراء والبيع'}],['khorda-purchases',{en:'Purchase log (blurred)',ar:'سجل المشتريات (مموّه)'}],['khorda-tracking',{en:'Trip tracking (blurred)',ar:'تتبع الرحلات (مموّه)'}],['khorda-monthly',{en:'Monthly reports (blurred)',ar:'التقارير الشهرية (مموّه)'}],['khorda-clients',{en:'Client management',ar:'إدارة العملاء'}]]},
 {id:'bmart',c:'systems',s:'retail',t:'B-Mart',k:{en:'Multi-branch retail system',ar:'نظام متاجر متعددة الفروع'},
  d:{en:'Management system for a clothing store with several branches, built around fast checkout and clear accountability for every shift.',ar:'نظام إدارة لمتجر ملابس متعدد الفروع، مبني على سرعة الكاشير ووضوح المسؤولية في كل وردية.'},
@@ -249,7 +249,7 @@ var P=[
 {id:'lamma',c:'platforms',s:'ecommerce',t:'Lamma',k:{en:'Multi-vendor marketplace',ar:'سوق إلكتروني متعدد البائعين'},
  d:{en:'A marketplace where every seller has a store and buyers check out once for items from different sellers. Mobile first, in Arabic and English.',ar:'سوق إلكتروني لكل بائع فيه متجره، ويشتري العميل من عدة بائعين في طلب واحد. مصمم للموبايل أولًا بالعربي والإنجليزي.'},
  l:{en:['Unified cart across sellers, cash on delivery','Coupon codes and promotions','Shipping rates per governorate','Wishlist, search and categories','Seller admin panel'],ar:['سلة موحدة بين البائعين والدفع عند الاستلام','أكواد خصم وعروض','أسعار شحن لكل محافظة','المفضلة والبحث والتصنيفات','لوحة إدارة للبائع']},
- tg:['Next.js','Supabase','Vercel'],live:'https://lamma-store.vercel.app/',ll:{en:'Live preview',ar:'معاينة مباشرة'},
+ tg:['Next.js','Supabase','Vercel'],demo:'https://lamma-demo-beta.vercel.app',live:'https://lamma-store.vercel.app/',ll:{en:'Live preview',ar:'معاينة مباشرة'},
  im:[['lamma-home',{en:'Home',ar:'الرئيسية'}],['lamma-products',{en:'Products',ar:'المنتجات'}],['lamma-shipping',{en:'Shipping rates',ar:'أسعار الشحن'}],['lamma-coupons',{en:'Coupons',ar:'الكوبونات'}]]},
 {id:'mal3aby',c:'platforms',s:'community',t:'Mal3aby',k:{en:'Football community platform',ar:'منصة مجتمع كرة القدم'},
  d:{en:'A social platform for Egyptian football: players, coaches, photographers and pitches in one place.',ar:'منصة اجتماعية لكرة القدم المصرية تجمع اللاعبين والمدربين والمصورين والملاعب في مكان واحد.'},
@@ -289,7 +289,7 @@ function applyStatic(){
 }
 function tagsH(p){return'<div class="tags" translate="no">'+p.tg.map(function(x){return'<span>'+x+'</span>'}).join('')+'</div>'}
 function lisH(p){var a=p.l[L];return a.length?(p.lh?'<div style="font-weight:700;margin-top:14px">'+g(p.lh)+'</div>':'')+'<ul class="l">'+a.map(function(x){return'<li>'+B(x)+'</li>'}).join('')+'</ul>':''}
-function linksH(p){var h='';if(p.live||p.repo){h='<div class="links">';if(p.live)h+='<a class="btn p" href="'+p.live+'">'+g(p.ll)+'</a>';if(p.repo)h+='<a class="btn" href="'+p.repo+'">'+T.src[L]+'</a>';h+='</div>'}
+function linksH(p){var h='';if(p.live||p.repo||p.demo){h='<div class="links">';if(p.demo)h+='<a class="btn p" href="'+p.demo+'" target="_blank" rel="noopener">'+T.tryd[L]+'</a>';if(p.live)h+='<a class="btn p" href="'+p.live+'">'+g(p.ll)+'</a>';if(p.repo)h+='<a class="btn" href="'+p.repo+'">'+T.src[L]+'</a>';h+='</div>'}
  if(p.priv)h+='<div class="priv">'+(p.note?g(p.note):T.privd[L])+'</div>';return h}
 function mediaH(p){
  var bar=p.live?p.live.replace('https://','').replace(/\/$/,''):(p.vid?T.bar_demo[L]:(p.im?T.bar_shots[L]:T.bar_over[L]));
@@ -302,7 +302,7 @@ function mediaH(p){
 function cardH(p){
  var m=p.poster?'<div class="cm"><img src="'+I+p.poster+'" alt="" loading="lazy"><span class="play">'+T.watch[L]+'</span></div>':p.im?'<div class="cm"><img src="'+I+p.im[0][0]+'.jpg" alt="" loading="lazy"></div>':'<div class="cm g"><b>'+g(p.t)+'</b>'+(p.vid?'<span class="play">'+T.watch[L]+'</span>':'')+'</div>';
  var d=g(p.d),short=L==='ar'?d.split('. ')[0]:d.split('. ')[0].replace(/\.$/,'')+'.';
- return'<button type="button" class="card" data-id="'+p.id+'">'+m+'<div class="cb"><div class="kind">'+B(g(p.k))+'</div><h3>'+g(p.t)+'</h3><p>'+B(short)+'</p><span class="more">'+T.details[L]+'</span></div></button>'}
+ return'<button type="button" class="card" data-id="'+p.id+'">'+m+'<div class="cb"><div class="kind">'+B(g(p.k))+'</div><h3>'+g(p.t)+'</h3><p>'+B(short)+'</p><span class="more">'+T.details[L]+'</span>'+(p.demo?'<span class="tdm" data-demo="'+p.demo+'" role="link">'+T.tryd[L]+' ↗</span>':'')+'</div></button>'}
 function renderWork(){
  var tb='<button type="button" class="'+(cat==='all'?'on':'')+'" data-cat="all">'+T.all[L]+'</button>'+CATS.map(function(c){return'<button type="button" class="'+(cat===c.id?'on':'')+'" data-cat="'+c.id+'">'+g(c.n)+'</button>'}).join('');
  document.getElementById('tabs').innerHTML=tb;
@@ -319,6 +319,7 @@ document.addEventListener('click',function(e){
  if(e.target.closest('#lang')){L=L==='ar'?'en':'ar';try{localStorage.setItem('ft-lang',L)}catch(x){}render();return}
  if(t=e.target.closest('[data-cat]')){cat=t.dataset.cat;sub='all';renderWork();return}
  if(t=e.target.closest('[data-sub]')){sub=t.dataset.sub;renderWork();return}
+ if(t=e.target.closest('[data-demo]')){window.open(t.dataset.demo,'_blank','noopener');return}
  var c=e.target.closest('.card');
  if(c){var p=P.filter(function(x){return x.id===c.dataset.id})[0];dg.innerHTML='<div class="dh"><div><div class="kind">'+g(p.k)+'</div><h3>'+g(p.t)+'</h3></div><button class="x" type="button" aria-label="'+T.close[L]+'" data-x="1">×</button></div><div class="db"><div><p>'+B(g(p.d))+'</p>'+lisH(p)+tagsH(p)+linksH(p)+'</div><div>'+mediaH(p)+'</div></div>';dg.setAttribute('dir',document.documentElement.dir);dg.showModal();return}
  if(e.target.closest('[data-x]')||e.target===dg){closeDg();return}
