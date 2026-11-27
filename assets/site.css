@@ -204,3 +204,14 @@ nav a.on{color:var(--ac);font-weight:700}
  .proj{grid-template-columns:1fr;gap:28px}.proj .win{position:static}
  .pg{padding:44px 0 72px}
 }
+
+/* Floating WhatsApp button (fixed while scrolling, all pages) */
+.wa-fab{position:fixed;inset-block-end:20px;inset-inline-end:20px;z-index:60;display:flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 12px 26px -8px rgba(11,27,58,.45);text-decoration:none;transition:transform .2s,box-shadow .2s}
+.wa-fab:hover{transform:translateY(-3px) scale(1.05);box-shadow:0 16px 32px -10px rgba(11,27,58,.5)}
+.wa-fab svg{width:31px;height:31px;display:block;fill:#fff}
+.wa-fab:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+footer{padding-bottom:96px}
+footer .team{color:var(--ink);font-weight:500}
+footer .team .lbl{color:var(--mute);font-weight:600}
+footer .team bdi{font-weight:700}
+@media(max-width:560px){.wa-fab{width:54px;height:54px;inset-block-end:16px;inset-inline-end:16px}}
