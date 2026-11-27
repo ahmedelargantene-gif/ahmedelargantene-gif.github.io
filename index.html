@@ -129,13 +129,13 @@ var I='assets/img/',V='assets/videos/';
 var P=[
 {g:'products',t:'Masar',k:'Online learning platform',d:'An Arabic learning platform where students follow a clear path, lesson by lesson, from the basics to a final project.',
  l:['Recorded lectures with protected video player','Instant-graded exams after every lecture','Step-by-step learning path with progress tracking','Admin panel to publish courses, lectures and exams'],
- tg:['Next.js','Supabase','Arabic first'],live:'https://masar-delta-five.vercel.app/',ll:'Open platform',im:[['masar','Home page']]},
+ tg:['Next.js','Supabase','Arabic first'],live:'https://masar-delta-five.vercel.app/',ll:'Open platform',vid:'masar.mp4',poster:'poster-masar.jpg'},
 {g:'products',t:'Aqarix',k:'Real estate management system',d:'A complete system for real estate companies. Each company gets its own separate workspace and data.',
  l:['Properties, units and clients','Sales, accounts and maintenance','Smart import of existing data','Separate workspace for every company'],
- tg:['Multi-company','Arabic','Reports'],live:'https://aqarix.vercel.app/',ll:'Open system',im:[['aqarix','Sign-in page']]},
+ tg:['Multi-company','Arabic','Reports'],live:'https://aqarix.vercel.app/',ll:'Open system',vid:'aqarix.mp4',poster:'poster-aqarix.jpg'},
 {g:'products',t:'AI Doctor',k:'Health app with AI assistant',d:'A mobile health app that helps patients understand their health and reach a doctor quickly. Results are guidance only and never replace a doctor.',
  l:['X-ray and lab analysis with a report sent to a doctor','Medical AI assistant and doctors directory','Pharmacy orders and pulse measurement','Health tracking, emergency screen and reports','Admin portal to approve doctors and a doctor portal to review cases'],
- tg:['Mobile app','AI','Admin and doctor portals'],live:'https://ai-doctor-rose.vercel.app/',ll:'Open app',im:[['aidoctor','Account and navigation']]},
+ tg:['Mobile app','AI','Admin and doctor portals'],live:'https://ai-doctor-rose.vercel.app/',ll:'Open app',vid:'ai-doctor.mp4',poster:'poster-ai-doctor.jpg'},
 {g:'products',t:'Tazkarna',k:'Event ticketing platform',d:'A platform for finding events and booking tickets, with QR tickets delivered instantly and tools for event organizers.',
  l:['Search events by city and category','QR ticket delivered to the phone','Organizer accounts and ticket tracking','Arabic and English'],
  tg:['Tickets','QR codes','Organizers'],live:'https://tazkarna.vercel.app/',ll:'Open platform',im:[['tazkarna','Home page']]},
@@ -188,7 +188,7 @@ P.forEach(function(p){
  var bar=p.live?p.live.replace('https://','').replace(/\/$/,''):(p.vid?'Demo video':'Screenshots');
  h+='<div class="win"><div class="bar"><i></i><i></i><i></i><em>'+bar+'</em></div>';
  if(p.im)h+='<div class="shot"><img src="'+I+p.im[0][0]+'.jpg" alt="'+p.im[0][1]+'"></div>'+(p.im.length>1?'<div class="th">'+p.im.map(function(x,i){return'<button type="button" class="'+(i?'':'on')+'" data-s="'+I+x[0]+'.jpg" data-a="'+x[1]+'"><img src="'+I+x[0]+'.jpg" alt="'+x[1]+'"></button>'}).join('')+'</div>':'');
- else if(p.vid)h+='<div class="shot"><video controls preload="metadata" src="'+V+p.vid+'"></video><div class="soon">Demo video coming soon</div></div>';
+ else if(p.vid)h+='<div class="shot"><video controls preload="none" playsinline'+(p.poster?' poster="'+I+p.poster+'"':'')+' src="'+V+p.vid+'"></video><div class="soon">Demo video coming soon</div></div>';
  else if(p.panel)h+='<div class="panel">'+p.panel.map(function(x){return'<div><span>'+x[0]+'</span><b>'+x[1]+'</b></div>'}).join('')+'</div>';
  else h+='<div class="shot"><div class="soon" style="display:block">No public preview</div></div>';
  document.getElementById('g-'+p.g).insertAdjacentHTML('beforeend',h+'</div></div></article>');
