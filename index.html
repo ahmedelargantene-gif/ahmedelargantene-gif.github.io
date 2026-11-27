@@ -14,7 +14,7 @@
 <meta property="og:description" content="Software and AI solutions for growing businesses.">
 <meta property="og:image" content="https://ahmedelargantene-gif.github.io/assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f5f8ff;--sf:#fff;--ink:#0b1b3a;--mute:#53627f;--line:#dbe4f5;--ac:#2563eb;--acbg:#e8f0ff;--tint:#f1f5fd;--cy:#22b8f0;--dk:#071a45}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
@@ -61,7 +61,7 @@ h2{font-size:clamp(26px,3.6vw,38px);font-weight:800;letter-spacing:-.02em}
 .kind{font-size:13px;font-weight:700;color:var(--ac);margin-bottom:6px}
 .feat h3{font-size:30px;font-weight:800}
 .feat p{margin:12px 0;color:var(--mute)}
-ul.l{margin:14px 0 0;padding-left:18px}ul.l li{margin:6px 0}
+ul.l{margin:14px 0 0;padding-inline-start:20px;padding-left:0}ul.l li{margin:6px 0}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
 .tags span{font-size:12.5px;font-weight:500;padding:3px 10px;border-radius:999px;background:var(--acbg);color:var(--ac)}
 .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
@@ -76,13 +76,13 @@ ul.l{margin:14px 0 0;padding-left:18px}ul.l li{margin:6px 0}
 .shot img{width:100%;height:100%;object-fit:contain}
 .soon{display:none;margin:auto;color:var(--mute);font-size:14px;padding:20px;text-align:center}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}#g-all{grid-template-columns:repeat(4,1fr)}
-.card{background:var(--sf);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-align:left;padding:0;font:inherit;color:inherit;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.card{background:var(--sf);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-align:start;padding:0;font:inherit;color:inherit;cursor:pointer;transition:transform .25s,box-shadow .25s}
 .card:hover{transform:translateY(-4px);box-shadow:0 26px 44px -28px rgba(11,27,58,.5)}
 .cm{aspect-ratio:16/9;background:var(--tint);overflow:hidden;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line);position:relative}
 .cm img{width:100%;height:100%;object-fit:cover;object-position:top}
 .cm.g{background:linear-gradient(135deg,var(--dk),#1546b8);color:#fff}
 .cm.g b{font:800 22px Sora;padding:0 20px;text-align:center}
-.play{position:absolute;right:12px;bottom:12px;background:#fff;color:var(--dk);font-size:12.5px;font-weight:700;padding:4px 12px;border-radius:999px}
+.play{position:absolute;inset-inline-end:12px;bottom:12px;background:#fff;color:var(--dk);font-size:12.5px;font-weight:700;padding:4px 12px;border-radius:999px}
 .cb{padding:20px 22px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
 .cb h3{font-size:19px}.cb p{margin:0;color:var(--mute);font-size:14.5px}
 .cb .more{margin-top:auto;padding-top:12px;font-weight:700;font-size:14px;color:var(--ac)}
@@ -114,139 +114,219 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ac);outline-offset:
 @media(max-width:900px){.hero .w,.feat,.feat:nth-child(even),.db{grid-template-columns:1fr}.feat:nth-child(even) .fm{order:0}.hv{order:-1}.hv .badge{width:190px}.hero{padding:50px 0 60px}.svc,.grid,#g-all{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}nav a:not(.cta){display:none}section{padding:64px 0}.feat{padding:22px}}
 @media(max-width:560px){.svc,.grid,#g-all,.steps{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.rv{opacity:1;transform:none}}
+
+html[dir=rtl] body{font-family:'Cairo','DM Sans',system-ui,sans-serif}
+html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3,html[dir=rtl] .num,html[dir=rtl] .steps b,html[dir=rtl] .cm.g b{font-family:'Cairo',sans-serif;letter-spacing:0}
+html[dir=rtl] .tags,html[dir=rtl] .logo{direction:ltr}
+html[dir=rtl] .tags span{direction:rtl}
+.lang{border:1.5px solid var(--line);background:var(--sf);border-radius:10px;padding:7px 14px;font:700 14px inherit;font-family:inherit;cursor:pointer;color:var(--ink)}
+.lang:hover{border-color:var(--ac);color:var(--ac)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.tabs button{font:700 15px/1 inherit;font-family:inherit;padding:13px 22px;border-radius:12px;border:1.5px solid var(--line);background:var(--sf);color:var(--ink);cursor:pointer;transition:all .2s}
+.tabs button:hover{border-color:var(--ac)}
+.tabs button.on{background:var(--ac);border-color:var(--ac);color:#fff;box-shadow:0 10px 24px -12px rgba(37,99,235,.7)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px;min-height:38px}
+.chips button{font:500 14px/1 inherit;font-family:inherit;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--tint);color:var(--mute);cursor:pointer}
+.chips button.on{background:var(--acbg);border-color:var(--ac);color:var(--ac);font-weight:700}
+.empty{grid-column:1/-1;background:var(--sf);border:1px dashed var(--line);border-radius:18px;padding:40px;text-align:center;color:var(--mute)}
+.empty .btn{margin-top:16px}
+.hide{display:none!important}
+.hero .w{direction:inherit}
+.dh{direction:inherit}
+@media(max-width:900px){nav a:not(.cta){display:none}}
+
 </style>
 </head>
 <body>
 <header class="top"><div class="w"><a class="logo" translate="no" href="#top"><img src="assets/logo.png" alt="Future Tech logo">Future Tech</a>
-<nav><a href="#services">Services</a><a href="#products">Products</a><a href="#systems">Client work</a><a href="#ai">AI and robotics</a><a href="#process">How we work</a><a class="cta" href="#contact">Contact us</a></nav></div></header>
+<nav><a href="#services" data-t="n_services"></a><a href="#work" data-t="n_work"></a><a href="#ai" data-t="n_ai"></a><a href="#process" data-t="n_process"></a><button class="lang" id="lang" type="button" aria-label="Language"></button><a class="cta" href="#contact" data-t="n_contact"></a></nav></div></header>
 <main id="top">
 <div class="hero"><div class="w">
-<div><span class="eyebrow">Software and AI company in Alexandria, Egypt</span>
-<h1 translate="no">We build software and AI that move your business forward</h1>
-<p class="lead">Future Tech designs, builds and runs business systems, web platforms, mobile apps and AI solutions. One team takes your project from idea to a live product.</p>
-<div class="btns"><a class="btn p" href="#products">See our products</a><a class="btn" href="#contact">Start a project</a></div></div>
+<div><span class="eyebrow" data-t="eyebrow"></span>
+<h1 data-t="h1"></h1>
+<p class="lead" data-t="lead"></p>
+<div class="btns"><a class="btn p" href="#work" data-t="b_work"></a><a class="btn" href="#contact" data-t="b_start"></a></div></div>
 <div class="hv"><div class="badge"><img src="assets/logo.png" alt="Future Tech"></div></div>
 </div></div>
-<div class="focus"><div class="w"><span>Custom software</span><span>AI solutions</span><span>Business systems</span><span>Web platforms</span><span>Mobile apps</span><span>Automation</span></div></div>
+<div class="focus"><div class="w" id="focus"></div></div>
 
-<section id="services"><div class="w"><div class="sh"><span class="num">01 Services</span><h2>What we do</h2><p>Strategy, design, engineering and support under one roof.</p></div>
-<div class="svc">
-<div class="rv"><i>AI</i><h3>AI solutions</h3><p>AI assistants, document and image analysis, and smart agents that handle real work for your team.</p></div>
-<div class="rv"><i>ERP</i><h3>Business systems</h3><p>ERP, point of sale, inventory, accounts and reporting for shops, factories and companies.</p></div>
-<div class="rv"><i>WEB</i><h3>Web platforms</h3><p>Company websites, online stores, marketplaces and learning platforms that scale with you.</p></div>
-<div class="rv"><i>APP</i><h3>Mobile apps</h3><p>Android and web apps with accounts, notifications and admin panels.</p></div>
-<div class="rv"><i>BOT</i><h3>Automation</h3><p>Workflows and automated testing that remove repetitive work and catch errors early.</p></div>
-<div class="rv"><i>IoT</i><h3>Embedded and robotics</h3><p>Robots and devices built on ESP32 and Raspberry Pi, with firmware and computer vision.</p></div>
-</div></div></section>
+<section id="services"><div class="w"><div class="sh"><span class="num" data-t="s1n"></span><h2 data-t="s1h"></h2><p data-t="s1p"></p></div>
+<div class="svc" id="svc"></div></div></section>
 
-<section id="products" class="alt"><div class="w"><div class="sh"><span class="num">02 Products</span><h2>Our own products</h2><p>Platforms we designed, built and run ourselves. Watch the demo or open the live version.</p></div><div id="g-products"></div></div></section>
+<section id="work" class="alt"><div class="w"><div class="sh"><span class="num" data-t="s2n"></span><h2 data-t="s2h"></h2><p data-t="s2p"></p></div>
+<div class="tabs" id="tabs" role="tablist"></div><div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div></div></section>
 
-<section id="systems"><div class="w"><div class="sh"><span class="num">03 Client work</span><h2>Systems built for clients</h2><p>Software that runs real shops and companies every day. Select a project to see details. Systems with real customer data show screenshots with sensitive details blurred.</p></div>
-<div class="grid" id="g-systems"></div></div></section>
+<section id="ai"><div class="w"><div class="sh"><span class="num" data-t="s3n"></span><h2 data-t="s3h"></h2><p data-t="s3p"></p></div><div class="grid" id="g-all"></div></div></section>
 
-<section id="ai" class="alt"><div class="w"><div class="sh"><span class="num">04 AI and robotics</span><h2>AI, automation and robotics</h2><p>Engineering projects that combine software with sensors, vision and machines.</p></div><div class="grid" id="g-all"></div></div></section>
+<section id="process" class="alt"><div class="w"><div class="sh"><span class="num" data-t="s4n"></span><h2 data-t="s4h"></h2></div>
+<div class="steps" id="steps"></div></div></section>
 
-<section id="process"><div class="w"><div class="sh"><span class="num">05 How we work</span><h2>From idea to a live product</h2></div>
-<div class="steps">
-<div><b>Step 1</b><h3>Understand</h3><p>We learn your business, your users and what the system must do.</p></div>
-<div><b>Step 2</b><h3>Design</h3><p>You see the screens and the plan before we build.</p></div>
-<div><b>Step 3</b><h3>Build</h3><p>We develop in clear stages and show you progress as we go.</p></div>
-<div><b>Step 4</b><h3>Launch and support</h3><p>We deploy online, train your team and stay available after launch.</p></div>
-</div></div></section>
-
-<section id="contact" style="padding-top:0"><div class="w"><div class="cta-box"><h2>Have a project in mind?</h2><p>Tell us what your business needs. We reply with a clear plan and price.</p>
-<a class="btn" href="https://wa.me/201207178123?text=Hello%20Future%20Tech">Message us on WhatsApp</a></div></div></section>
+<section id="contact"><div class="w"><div class="cta-box"><h2 data-t="c_h"></h2><p data-t="c_p"></p>
+<a class="btn" href="https://wa.me/201207178123?text=Hello%20Future%20Tech" data-t="c_b"></a></div></div></section>
 </main>
-<footer><div class="w"><span translate="no"><b>Future Tech</b> Alexandria, Egypt</span><span>WhatsApp 01207178123</span></div></footer>
+<footer><div class="w"><span translate="no"><b>Future Tech</b> <span data-t="f_loc"></span></span><span><span data-t="f_wa"></span> 01207178123</span></div></footer>
 <dialog id="dg"></dialog>
 
 <script>
 var I='assets/img/',V='assets/videos/';
+var T={
+n_services:{en:'Services',ar:'الخدمات'},n_work:{en:'Our work',ar:'أعمالنا'},n_ai:{en:'AI and robotics',ar:'الذكاء الاصطناعي والروبوتات'},n_process:{en:'How we work',ar:'طريقة العمل'},n_contact:{en:'Contact us',ar:'تواصل معنا'},
+eyebrow:{en:'Software and AI company in Alexandria, Egypt',ar:'شركة برمجيات وذكاء اصطناعي في الإسكندرية، مصر'},
+h1:{en:'We build software and AI that move your business forward',ar:'نبني برمجيات وحلول ذكاء اصطناعي تدفع عملك للأمام'},
+lead:{en:'Future Tech designs, builds and runs business systems, web platforms, mobile apps and AI solutions. One team takes your project from idea to a live product.',ar:'فيوتشر تك تصمم وتبني وتشغّل أنظمة الأعمال والمنصات والتطبيقات وحلول الذكاء الاصطناعي. فريق واحد ينقل مشروعك من الفكرة إلى منتج يعمل على الإنترنت.'},
+b_work:{en:'See our work',ar:'شاهد أعمالنا'},b_start:{en:'Start a project',ar:'ابدأ مشروعك'},
+s1n:{en:'01 Services',ar:'01 الخدمات'},s1h:{en:'What we do',ar:'ما نقدمه'},s1p:{en:'Design, engineering and support under one roof.',ar:'التصميم والتطوير والدعم الفني في مكان واحد.'},
+s2n:{en:'02 Our work',ar:'02 أعمالنا'},s2h:{en:'Projects we have built',ar:'مشاريع نفذناها'},s2p:{en:'Choose a category to browse. Select a project to see details. Systems with real customer data show screenshots with sensitive details blurred.',ar:'اختر تصنيفًا لاستعراض المشاريع، ثم اضغط على أي مشروع لعرض تفاصيله. الأنظمة التي تحتوي على بيانات عملاء حقيقية تظهر بلقطات شاشة مع إخفاء البيانات الحساسة.'},
+s3n:{en:'03 AI and robotics',ar:'03 الذكاء الاصطناعي والروبوتات'},s3h:{en:'AI, automation and robotics',ar:'الذكاء الاصطناعي والأتمتة والروبوتات'},s3p:{en:'Engineering projects that combine software with sensors, vision and machines.',ar:'مشاريع هندسية تجمع بين البرمجيات والحساسات والرؤية الحاسوبية والآلات.'},
+s4n:{en:'04 How we work',ar:'04 طريقة العمل'},s4h:{en:'From idea to a live product',ar:'من الفكرة إلى منتج يعمل'},
+c_h:{en:'Have a project in mind?',ar:'عندك مشروع في بالك؟'},c_p:{en:'Tell us what your business needs. We reply with a clear plan and price.',ar:'احكِ لنا ما يحتاجه عملك، وسنرد عليك بخطة واضحة وسعر.'},c_b:{en:'Message us on WhatsApp',ar:'راسلنا على واتساب'},
+f_loc:{en:'Alexandria, Egypt',ar:'الإسكندرية، مصر'},f_wa:{en:'WhatsApp',ar:'واتساب'},
+all:{en:'All',ar:'الكل'},details:{en:'View details',ar:'عرض التفاصيل'},watch:{en:'Watch demo',ar:'شاهد العرض'},src:{en:'Source code',ar:'الكود المصدري'},close:{en:'Close',ar:'إغلاق'},
+privd:{en:'Private system with real data. Screenshots only.',ar:'نظام خاص ببيانات حقيقية. لقطات شاشة فقط.'},
+demo:{en:'Private demo on request',ar:'عرض خاص عند الطلب'},
+empty_t:{en:'We build company websites for businesses in every field. Tell us about your company and we will show you a plan and a design.',ar:'نصمم مواقع شركات لمختلف المجالات. احكِ لنا عن شركتك وسنعرض عليك خطة وتصميمًا.'},empty_b:{en:'Ask about a company website',ar:'اسأل عن موقع لشركتك'},
+bar_demo:{en:'Demo video',ar:'فيديو توضيحي'},bar_shots:{en:'Screenshots',ar:'لقطات شاشة'},bar_over:{en:'Overview',ar:'نظرة عامة'}
+};
+var SV=[
+['AI',{en:'AI solutions',ar:'حلول الذكاء الاصطناعي'},{en:'AI assistants, document and image analysis, and smart agents that handle real work for your team.',ar:'مساعدون أذكياء وتحليل المستندات والصور ووكلاء يؤدون مهامّ حقيقية لفريقك.'}],
+['ERP',{en:'Business systems',ar:'أنظمة الأعمال'},{en:'ERP, point of sale, inventory, accounts and reporting for shops, factories and companies.',ar:'أنظمة ERP ونقاط بيع ومخزون وحسابات وتقارير للمتاجر والمصانع والشركات.'}],
+['WEB',{en:'Web platforms and websites',ar:'المنصات والمواقع'},{en:'Company websites, online stores, marketplaces and learning platforms that scale with you.',ar:'مواقع شركات ومتاجر إلكترونية وأسواق ومنصات تعليمية تنمو معك.'}],
+['APP',{en:'Mobile apps',ar:'تطبيقات الموبايل'},{en:'Android and web apps with accounts, notifications and admin panels.',ar:'تطبيقات أندرويد وويب بحسابات وإشعارات ولوحات تحكم.'}],
+['BOT',{en:'Automation',ar:'الأتمتة'},{en:'Workflows and automated testing that remove repetitive work and catch errors early.',ar:'سير عمل واختبارات آلية تلغي المهام المتكررة وتكتشف الأخطاء مبكرًا.'}],
+['IoT',{en:'Embedded and robotics',ar:'الأنظمة المدمجة والروبوتات'},{en:'Robots and devices built on ESP32 and Raspberry Pi, with firmware and computer vision.',ar:'روبوتات وأجهزة مبنية على ESP32 وRaspberry Pi مع برمجة مدمجة ورؤية حاسوبية.'}]];
+var FOCUS=[{en:'Custom software',ar:'برمجيات مخصصة'},{en:'AI solutions',ar:'حلول ذكاء اصطناعي'},{en:'Business systems',ar:'أنظمة أعمال'},{en:'Web platforms',ar:'منصات ويب'},{en:'Mobile apps',ar:'تطبيقات'},{en:'Automation',ar:'أتمتة'}];
+var STEPS=[[{en:'Understand',ar:'الفهم'},{en:'We learn your business, your users and what the system must do.',ar:'نتعرف على عملك ومستخدميك وما يجب أن يؤديه النظام.'}],
+[{en:'Design',ar:'التصميم'},{en:'You see the screens and the plan before we build.',ar:'ترى الشاشات والخطة قبل أن نبدأ البناء.'}],
+[{en:'Build',ar:'التطوير'},{en:'We develop in clear stages and show you progress as we go.',ar:'نطور على مراحل واضحة ونعرض لك التقدم أولًا بأول.'}],
+[{en:'Launch and support',ar:'الإطلاق والدعم'},{en:'We deploy online, train your team and stay available after launch.',ar:'ننشر النظام على الإنترنت وندرب فريقك ونبقى بجانبك بعد الإطلاق.'}]];
+var CATS=[
+{id:'systems',n:{en:'Systems',ar:'الأنظمة'},subs:[['realestate',{en:'Real estate',ar:'عقارات'}],['restaurants',{en:'Restaurants and cafes',ar:'مطاعم وكافيهات'}],['retail',{en:'Retail',ar:'تجزئة'}],['trade',{en:'Trading and industry',ar:'تجارة وصناعة'}],['multi',{en:'Multi-business',ar:'أنشطة متعددة'}]]},
+{id:'platforms',n:{en:'Platforms',ar:'المنصات'},subs:[['education',{en:'Education',ar:'تعليم'}],['ecommerce',{en:'E-commerce',ar:'تجارة إلكترونية'}],['events',{en:'Events',ar:'فعاليات'}],['community',{en:'Community',ar:'مجتمعات'}],['ai',{en:'AI platforms',ar:'منصات ذكاء اصطناعي'}]]},
+{id:'websites',n:{en:'Company websites',ar:'مواقع الشركات'},subs:[]},
+{id:'apps',n:{en:'Apps',ar:'التطبيقات'},subs:[['health',{en:'Health',ar:'صحة'}]]}];
 var P=[
-{g:'products',t:'Masar',k:'Online learning platform',d:'An Arabic learning platform where students follow a clear path, lesson by lesson, from the basics to a final project.',
- l:['Recorded lectures with protected video player','Instant-graded exams after every lecture','Step-by-step learning path with progress tracking','Admin panel to publish courses, lectures and exams'],
- tg:['Next.js','Supabase','Arabic first'],live:'https://masar-delta-five.vercel.app/',ll:'Open platform',vid:'masar.mp4',poster:'poster-masar.jpg'},
-{g:'products',t:'Aqarix',k:'Real estate management system',d:'A complete system for real estate companies. Each company gets its own separate workspace and data.',
- l:['Properties, units and clients','Sales, accounts and maintenance','Smart import of existing data','Separate workspace for every company'],
- tg:['Multi-company','Arabic','Reports'],live:'https://aqarix.vercel.app/',ll:'Open system',vid:'aqarix.mp4',poster:'poster-aqarix.jpg'},
-{g:'products',t:'AI Doctor',k:'Health app with AI assistant',d:'A mobile health app that helps patients understand their health and reach a doctor quickly. Results are guidance only and never replace a doctor.',
- l:['X-ray and lab analysis with a report sent to a doctor','Medical AI assistant and doctors directory','Pharmacy orders and pulse measurement','Health tracking, emergency screen and reports','Admin portal to approve doctors and a doctor portal to review cases'],
- tg:['Mobile app','AI','Admin and doctor portals'],live:'https://ai-doctor-rose.vercel.app/',ll:'Open app',vid:'ai-doctor.mp4',poster:'poster-ai-doctor.jpg'},
-{g:'products',t:'Tazkarna',k:'Event ticketing platform',d:'A platform for finding events and booking tickets, with QR tickets delivered instantly and tools for event organizers.',
- l:['Search events by city and category','QR ticket delivered to the phone','Organizer accounts and ticket tracking','Arabic and English'],
- tg:['Tickets','QR codes','Organizers'],live:'https://tazkarna.vercel.app/',ll:'Open platform',im:[['tazkarna','Home page']]},
-{g:'products',t:'Digital Workforce OS',k:'AI employees for businesses',d:'A platform that gives a company a team of AI employees, each with a defined job, working on content, customer replies and daily planning.',
- l:['12 AI employees, each for a different job','Daily proposals the owner approves with one tap','Automatic replies to customer messages and comments','Posts and stories for social pages'],
- tg:['AI','Automation','SaaS'],priv:1,note:'Available to companies on request.'},
-
-{g:'systems',t:'Axis ERP',k:'Multi-tenant SaaS',d:'One platform that configures itself for each type of business. Every business gets its own isolated workspace and a 5-day free trial.',
- l:['Point of sale with table map and takeaway','Inventory, customers, suppliers and purchases','Treasury and business reports','Appointment booking for salons and offices','Owner panel to manage subscriptions'],
- tg:['7+ business types','POS','Inventory','Reports'],live:'https://axis-erp-jade.vercel.app/',ll:'Live preview',
- im:[['axis-home','Landing page'],['axis-types','Supported business types'],['axis-pos','Point of sale with tables'],['axis-menu','Product list']]},
-{g:'systems',t:'Scrap-trading ERP',k:'Used daily with real data',d:'Runs the daily operation of a scrap-trading company, from buying at the yard to selling to factories and tracking every pound of profit.',
- l:['Purchases from dealers and sales to factories with automatic profit','Trip tracking from pickup to delivery','Treasury, expenses, payroll and investor accounts','Monthly financial reports and account statements','Manager and employee permissions'],
+{id:'masar',c:'platforms',s:'education',t:'Masar',k:{en:'Online learning platform',ar:'منصة تعليم إلكتروني'},
+ d:{en:'An Arabic learning platform where students follow a clear path, lesson by lesson, from the basics to a final project.',ar:'منصة تعليمية عربية يسير فيها الطالب في مسار واضح درسًا بعد درس، من الأساسيات حتى المشروع النهائي.'},
+ l:{en:['Recorded lectures with protected video player','Instant-graded exams after every lecture','Step-by-step learning path with progress tracking','Admin panel to publish courses, lectures and exams'],ar:['محاضرات مسجلة بمشغل فيديو محمي','اختبارات تُصحح فورًا بعد كل محاضرة','مسار تعلم متدرج مع متابعة التقدم','لوحة إدارة لنشر الكورسات والمحاضرات والاختبارات']},
+ tg:['Next.js','Supabase'],live:'https://masar-delta-five.vercel.app/',ll:{en:'Open platform',ar:'افتح المنصة'},vid:'masar.mp4',poster:'poster-masar.jpg'},
+{id:'aqarix',c:'systems',s:'realestate',t:'Aqarix',k:{en:'Real estate management system',ar:'نظام إدارة عقارات'},
+ d:{en:'A complete system for real estate companies. Each company gets its own separate workspace and data.',ar:'نظام متكامل لشركات العقارات. لكل شركة مساحة عمل وبيانات منفصلة تمامًا.'},
+ l:{en:['Properties, units and clients','Sales, accounts and maintenance','Smart import of existing data','Separate workspace for every company'],ar:['العقارات والوحدات والعملاء','المبيعات والحسابات والصيانة','استيراد ذكي للبيانات الحالية','مساحة عمل منفصلة لكل شركة']},
+ tg:['Multi-company','Reports'],live:'https://aqarix.vercel.app/',ll:{en:'Open system',ar:'افتح النظام'},vid:'aqarix.mp4',poster:'poster-aqarix.jpg'},
+{id:'aidoctor',c:'apps',s:'health',t:'AI Doctor',k:{en:'Health app with AI assistant',ar:'تطبيق صحي بمساعد ذكي'},
+ d:{en:'A mobile health app that helps patients understand their health and reach a doctor quickly. Results are guidance only and never replace a doctor.',ar:'تطبيق صحي يساعد المريض على فهم حالته والوصول إلى طبيب بسرعة. النتائج إرشادية فقط ولا تغني عن الطبيب.'},
+ l:{en:['X-ray and lab analysis with a report sent to a doctor','Medical AI assistant and doctors directory','Pharmacy orders and pulse measurement','Health tracking, emergency screen and reports','Admin portal to approve doctors and a doctor portal to review cases'],ar:['تحليل الأشعة والتحاليل مع تقرير يصل للطبيب','مساعد طبي بالذكاء الاصطناعي ودليل الأطباء','طلب الأدوية وقياس النبض','متابعة الصحة وشاشة طوارئ وتقارير','بوابة إدارة لاعتماد الأطباء وبوابة للطبيب لمراجعة الحالات']},
+ tg:['Mobile app','AI'],live:'https://ai-doctor-rose.vercel.app/',ll:{en:'Open app',ar:'افتح التطبيق'},vid:'ai-doctor.mp4',poster:'poster-ai-doctor.jpg'},
+{id:'tazkarna',c:'platforms',s:'events',t:'Tazkarna',k:{en:'Event ticketing platform',ar:'منصة حجز تذاكر الفعاليات'},
+ d:{en:'A platform for finding events and booking tickets, with QR tickets delivered instantly and tools for event organizers.',ar:'منصة للبحث عن الفعاليات وحجز التذاكر، مع تذكرة QR تصل فورًا وأدوات للمنظمين.'},
+ l:{en:['Search events by city and category','QR ticket delivered to the phone','Organizer accounts and ticket tracking','Arabic and English'],ar:['بحث عن الفعاليات حسب المدينة والتصنيف','تذكرة QR تصل على الهاتف','حسابات للمنظمين ومتابعة التذاكر','عربي وإنجليزي']},
+ tg:['Tickets','QR codes'],live:'https://tazkarna.vercel.app/',ll:{en:'Open platform',ar:'افتح المنصة'},im:[['tazkarna',{en:'Home page',ar:'الصفحة الرئيسية'}]]},
+{id:'dwos',c:'platforms',s:'ai',t:'Digital Workforce OS',k:{en:'AI employees for businesses',ar:'موظفون بالذكاء الاصطناعي للشركات'},
+ d:{en:'A platform that gives a company a team of AI employees, each with a defined job, working on content, customer replies and daily planning.',ar:'منصة تمنح الشركة فريقًا من الموظفين الأذكياء، لكل منهم وظيفة محددة، يعملون على المحتوى والرد على العملاء والتخطيط اليومي.'},
+ l:{en:['12 AI employees, each for a different job','Daily proposals the owner approves with one tap','Automatic replies to customer messages and comments','Posts and stories for social pages'],ar:['12 موظفًا ذكيًا، لكل واحد وظيفة مختلفة','مقترحات يومية يوافق عليها المالك بضغطة واحدة','ردود تلقائية على رسائل العملاء والتعليقات','منشورات وقصص للصفحات الاجتماعية']},
+ tg:['AI','Automation','SaaS'],priv:1,note:{en:'Available to companies on request.',ar:'متاح للشركات عند الطلب.'}},
+{id:'axis',c:'systems',s:'multi',t:'Axis ERP',k:{en:'Multi-tenant SaaS',ar:'نظام SaaS متعدد الأنشطة'},
+ d:{en:'One platform that configures itself for each type of business. Every business gets its own isolated workspace and a 5-day free trial.',ar:'منصة واحدة تتهيأ تلقائيًا لكل نوع نشاط. كل نشاط له مساحة عمل معزولة وتجربة مجانية لمدة 5 أيام.'},
+ l:{en:['Point of sale with table map and takeaway','Inventory, customers, suppliers and purchases','Treasury and business reports','Appointment booking for salons and offices','Owner panel to manage subscriptions'],ar:['نقطة بيع بخريطة طاولات وطلبات تيك أواي','المخزون والعملاء والموردون والمشتريات','الخزينة وتقارير النشاط','حجز المواعيد للصالونات والمكاتب','لوحة للمالك لإدارة الاشتراكات']},
+ tg:['7+ business types','POS','Inventory'],live:'https://axis-erp-jade.vercel.app/',ll:{en:'Live preview',ar:'معاينة مباشرة'},
+ im:[['axis-home',{en:'Landing page',ar:'الصفحة الرئيسية'}],['axis-types',{en:'Supported business types',ar:'أنواع الأنشطة المدعومة'}],['axis-pos',{en:'Point of sale with tables',ar:'نقطة البيع بالطاولات'}],['axis-menu',{en:'Product list',ar:'قائمة المنتجات'}]]},
+{id:'khorda',c:'systems',s:'trade',t:{en:'Scrap-trading ERP',ar:'نظام شركة تجارة الخردة'},k:{en:'Used daily with real data',ar:'يُستخدم يوميًا ببيانات حقيقية'},
+ d:{en:'Runs the daily operation of a scrap-trading company, from buying at the yard to selling to factories and tracking every pound of profit.',ar:'يدير التشغيل اليومي لشركة تجارة خردة، من الشراء في الساحة حتى البيع للمصانع، مع تتبع كل جنيه من الربح.'},
+ l:{en:['Purchases from dealers and sales to factories with automatic profit','Trip tracking from pickup to delivery','Treasury, expenses, payroll and investor accounts','Monthly financial reports and account statements','Manager and employee permissions'],ar:['مشتريات من التجار ومبيعات للمصانع مع حساب الربح تلقائيًا','تتبع الرحلات من الاستلام حتى التسليم','الخزينة والمصروفات والرواتب وحسابات المستثمرين','تقارير مالية شهرية وكشوف حسابات','صلاحيات للمدير والموظفين']},
  tg:['Firebase','Real-time data','Role-based access'],priv:1,
- im:[['khorda-dash','Dashboard'],['khorda-purchase','Purchase and sale entry'],['khorda-purchases','Purchase log (blurred)'],['khorda-tracking','Trip tracking (blurred)'],['khorda-monthly','Monthly reports (blurred)'],['khorda-clients','Client management']]},
-{g:'systems',t:'B-Mart',k:'Multi-branch retail system',d:'Management system for a clothing store with several branches, built around fast checkout and clear accountability for every shift.',
- l:['Barcode-scanner point of sale with returns and discounts','Inventory by size and colour','Staff shifts and attendance records','Expense, payroll and profit reports','Side-by-side branch comparison'],
+ im:[['khorda-dash',{en:'Dashboard',ar:'لوحة التحكم'}],['khorda-purchase',{en:'Purchase and sale entry',ar:'إدخال الشراء والبيع'}],['khorda-purchases',{en:'Purchase log (blurred)',ar:'سجل المشتريات (مموّه)'}],['khorda-tracking',{en:'Trip tracking (blurred)',ar:'تتبع الرحلات (مموّه)'}],['khorda-monthly',{en:'Monthly reports (blurred)',ar:'التقارير الشهرية (مموّه)'}],['khorda-clients',{en:'Client management',ar:'إدارة العملاء'}]]},
+{id:'bmart',c:'systems',s:'retail',t:'B-Mart',k:{en:'Multi-branch retail system',ar:'نظام متاجر متعددة الفروع'},
+ d:{en:'Management system for a clothing store with several branches, built around fast checkout and clear accountability for every shift.',ar:'نظام إدارة لمتجر ملابس متعدد الفروع، مبني على سرعة الكاشير ووضوح المسؤولية في كل وردية.'},
+ l:{en:['Barcode-scanner point of sale with returns and discounts','Inventory by size and colour','Staff shifts and attendance records','Expense, payroll and profit reports','Side-by-side branch comparison'],ar:['نقطة بيع بقارئ باركود مع المرتجعات والخصومات','مخزون حسب المقاس واللون','ورديات الموظفين وسجل الحضور','تقارير المصروفات والرواتب والأرباح','مقارنة بين الفروع']},
  tg:['Barcode POS','Multi-branch','Attendance'],priv:1,
- im:[['bmart-pos','Barcode point of sale'],['bmart-charts','Sales and purchases'],['bmart-dash','Dashboard (blurred)'],['bmart-reports','Reports (blurred)'],['bmart-attendance','Attendance (blurred)'],['bmart-branches','Branch comparison (blurred)']]},
-{g:'systems',t:'Restaurant management system',k:'Restaurants',d:'Handles orders, menu and daily numbers for a restaurant.',
- l:['Ordering by table or takeaway','Menu and sauce management','Invoices, expenses and suppliers','Daily dashboard and user accounts with subscription dates'],tg:['POS','Menu','Accounts'],priv:1,
- im:[['potato-orders','Table ordering'],['potato-menu','Menu management']]},
-{g:'platforms',t:'Lamma',k:'Multi-vendor marketplace',d:'A marketplace where every seller has a store and buyers check out once for items from different sellers. Mobile first, in Arabic and English.',
- l:['Unified cart across sellers, cash on delivery','Coupon codes and promotions','Shipping rates per governorate','Wishlist, search and categories','Seller admin panel'],
- tg:['Next.js','Supabase','Vercel'],live:'https://lamma-store.vercel.app/',ll:'Live preview',
- im:[['lamma-home','Home'],['lamma-products','Products'],['lamma-shipping','Shipping rates'],['lamma-coupons','Coupons']]},
-{g:'platforms',t:'Mal3aby',k:'Football community platform',d:'A social platform for Egyptian football: players, coaches, photographers and pitches in one place.',
- l:['Social feed and stories','Leagues and tournaments with team registration','Direct chat with voice notes','Notifications and admin dashboard'],
- tg:['Social','Real-time chat','Admin panel'],live:'https://mal3aby-eight.vercel.app/',ll:'Live preview',
- im:[['mal-feed','Home feed'],['mal-leagues','Leagues'],['mal-admin','Admin dashboard']]},
-{g:'automation',t:'Bank QA Automation',k:'Test automation and CI/CD',d:'Automated tests for a demo banking application, run by a pipeline that publishes a public report after every push.',
- l:['Browser tests with Playwright and the Page Object Model','Data-driven API tests with pytest and requests','GitHub Actions pipeline with a live HTML report'],
- tg:['Python','Playwright','pytest','GitHub Actions'],live:'https://ahmedelargantene-gif.github.io/bank-qa-automation/',ll:'Live test report',
- repo:'https://github.com/ahmedelargantene-gif/bank-qa-automation',panel:[['UI tests, Playwright','2 passed'],['API tests, pytest','7 passed'],['Pipeline, every push','Passing']]},
-{g:'iot',t:'Firefighting robot',k:'Robotics and embedded systems',d:'Fires spread within minutes, and sending a person to deal with one is dangerous. This robot finds a fire and puts it out on its own, so nobody has to be put at risk.',lh:'How it works',
- l:['A flame sensor detects the fire','The robot drives toward the fire automatically','A water pump sprays water onto the flames','Firmware written in embedded C for a fast, dependable response'],tg:['Flame sensor','Water pump','Embedded C','Autonomous'],vid:'firefighting-robot.mp4'},
-{g:'iot',t:'Beach-cleaning robot',k:'Robotics and embedded systems',d:'Waste left on beaches harms the sea and the people who use it. This robot cleans a defined area of sand by itself, with no manual effort.',lh:'How it works',
- l:['The operator sets the cleaning area through a website','The robot covers the area in a zigzag pattern','Front scoops dig into the sand and lift the waste','Collected waste is dropped into an onboard box'],tg:['Website control','Zigzag coverage','Robotics','Embedded'],vid:'beach-cleaning-robot.mp4'},
-{g:'iot',t:'Sign language to speech',k:'AI and Raspberry Pi',d:'People who are deaf or mute are often not understood by those who do not know sign language. This system recognizes their gestures and turns them into words anyone can read or hear.',lh:'How it works',
- l:['MediaPipe tracks the hand movements of the signer','The system recognizes each gesture and translates it into words','The words are shown on a screen','They are also spoken aloud through a speaker','Runs on a Raspberry Pi'],tg:['MediaPipe','Raspberry Pi','Computer vision'],vid:'sign-language.mp4'}
+ im:[['bmart-pos',{en:'Barcode point of sale',ar:'نقطة البيع بالباركود'}],['bmart-charts',{en:'Sales and purchases',ar:'المبيعات والمشتريات'}],['bmart-dash',{en:'Dashboard (blurred)',ar:'لوحة التحكم (مموّه)'}],['bmart-reports',{en:'Reports (blurred)',ar:'التقارير (مموّه)'}],['bmart-attendance',{en:'Attendance (blurred)',ar:'الحضور (مموّه)'}],['bmart-branches',{en:'Branch comparison (blurred)',ar:'مقارنة الفروع (مموّه)'}]]},
+{id:'resto',c:'systems',s:'restaurants',t:{en:'Restaurant management system',ar:'نظام إدارة المطاعم'},k:{en:'Restaurants',ar:'مطاعم'},
+ d:{en:'Handles orders, menu and daily numbers for a restaurant.',ar:'يدير الطلبات والمنيو وأرقام اليوم للمطعم.'},
+ l:{en:['Ordering by table or takeaway','Menu and sauce management','Invoices, expenses and suppliers','Daily dashboard and user accounts with subscription dates'],ar:['طلبات بالطاولة أو تيك أواي','إدارة المنيو والصوصات','الفواتير والمصروفات والموردون','لوحة يومية وحسابات مستخدمين بتواريخ اشتراك']},
+ tg:['POS','Menu','Accounts'],priv:1,
+ im:[['potato-orders',{en:'Table ordering',ar:'طلبات الطاولات'}],['potato-menu',{en:'Menu management',ar:'إدارة المنيو'}]]},
+{id:'lamma',c:'platforms',s:'ecommerce',t:'Lamma',k:{en:'Multi-vendor marketplace',ar:'سوق إلكتروني متعدد البائعين'},
+ d:{en:'A marketplace where every seller has a store and buyers check out once for items from different sellers. Mobile first, in Arabic and English.',ar:'سوق إلكتروني لكل بائع فيه متجره، ويشتري العميل من عدة بائعين في طلب واحد. مصمم للموبايل أولًا بالعربي والإنجليزي.'},
+ l:{en:['Unified cart across sellers, cash on delivery','Coupon codes and promotions','Shipping rates per governorate','Wishlist, search and categories','Seller admin panel'],ar:['سلة موحدة بين البائعين والدفع عند الاستلام','أكواد خصم وعروض','أسعار شحن لكل محافظة','المفضلة والبحث والتصنيفات','لوحة إدارة للبائع']},
+ tg:['Next.js','Supabase','Vercel'],live:'https://lamma-store.vercel.app/',ll:{en:'Live preview',ar:'معاينة مباشرة'},
+ im:[['lamma-home',{en:'Home',ar:'الرئيسية'}],['lamma-products',{en:'Products',ar:'المنتجات'}],['lamma-shipping',{en:'Shipping rates',ar:'أسعار الشحن'}],['lamma-coupons',{en:'Coupons',ar:'الكوبونات'}]]},
+{id:'mal3aby',c:'platforms',s:'community',t:'Mal3aby',k:{en:'Football community platform',ar:'منصة مجتمع كرة القدم'},
+ d:{en:'A social platform for Egyptian football: players, coaches, photographers and pitches in one place.',ar:'منصة اجتماعية لكرة القدم المصرية تجمع اللاعبين والمدربين والمصورين والملاعب في مكان واحد.'},
+ l:{en:['Social feed and stories','Leagues and tournaments with team registration','Direct chat with voice notes','Notifications and admin dashboard'],ar:['خلاصة اجتماعية وقصص','دوريات وبطولات مع تسجيل الفرق','محادثة مباشرة مع رسائل صوتية','إشعارات ولوحة إدارة']},
+ tg:['Social','Real-time chat','Admin panel'],live:'https://mal3aby-eight.vercel.app/',ll:{en:'Live preview',ar:'معاينة مباشرة'},
+ im:[['mal-feed',{en:'Home feed',ar:'الصفحة الرئيسية'}],['mal-leagues',{en:'Leagues',ar:'الدوريات'}],['mal-admin',{en:'Admin dashboard',ar:'لوحة الإدارة'}]]},
+{id:'bankqa',c:'ai',t:'Bank QA Automation',k:{en:'Test automation and CI/CD',ar:'اختبار آلي وCI/CD'},
+ d:{en:'Automated tests for a demo banking application, run by a pipeline that publishes a public report after every push.',ar:'اختبارات آلية لتطبيق بنكي تجريبي، يشغلها خط عمل ينشر تقريرًا عامًا بعد كل رفع للكود.'},
+ l:{en:['Browser tests with Playwright and the Page Object Model','Data-driven API tests with pytest and requests','GitHub Actions pipeline with a live HTML report'],ar:['اختبارات المتصفح بـ Playwright ونمط Page Object','اختبارات API مبنية على البيانات بـ pytest','خط عمل GitHub Actions مع تقرير HTML مباشر']},
+ tg:['Python','Playwright','pytest','GitHub Actions'],live:'https://ahmedelargantene-gif.github.io/bank-qa-automation/',ll:{en:'Live test report',ar:'تقرير الاختبار المباشر'},
+ repo:'https://github.com/ahmedelargantene-gif/bank-qa-automation',panel:[[{en:'UI tests, Playwright',ar:'اختبارات الواجهة، Playwright'},{en:'2 passed',ar:'نجح 2'}],[{en:'API tests, pytest',ar:'اختبارات API، pytest'},{en:'7 passed',ar:'نجح 7'}],[{en:'Pipeline, every push',ar:'خط العمل، عند كل رفع'},{en:'Passing',ar:'ناجح'}]]},
+{id:'fire',c:'ai',t:{en:'Firefighting robot',ar:'روبوت إطفاء الحرائق'},k:{en:'Robotics and embedded systems',ar:'روبوتات وأنظمة مدمجة'},
+ d:{en:'Fires spread within minutes, and sending a person to deal with one is dangerous. This robot finds a fire and puts it out on its own, so nobody has to be put at risk.',ar:'الحرائق تنتشر في دقائق، وإرسال شخص لإخمادها خطر عليه. هذا الروبوت يكتشف الحريق ويطفئه وحده دون تعريض أحد للخطر.'},lh:{en:'How it works',ar:'طريقة العمل'},
+ l:{en:['A flame sensor detects the fire','The robot drives toward the fire automatically','A water pump sprays water onto the flames','Firmware written in embedded C for a fast, dependable response'],ar:['حساس اللهب يكتشف الحريق','يتحرك الروبوت نحو الحريق تلقائيًا','مضخة المياه ترش الماء على النيران','برمجة مدمجة بلغة C لاستجابة سريعة وموثوقة']},
+ tg:['Flame sensor','Water pump','Embedded C'],vid:'firefighting-robot.mp4'},
+{id:'beach',c:'ai',t:{en:'Beach-cleaning robot',ar:'روبوت تنظيف الشواطئ'},k:{en:'Robotics and embedded systems',ar:'روبوتات وأنظمة مدمجة'},
+ d:{en:'Waste left on beaches harms the sea and the people who use it. This robot cleans a defined area of sand by itself, with no manual effort.',ar:'المخلفات على الشواطئ تضر بالبحر ومرتاديه. هذا الروبوت ينظف مساحة محددة من الرمال وحده دون مجهود يدوي.'},lh:{en:'How it works',ar:'طريقة العمل'},
+ l:{en:['The operator sets the cleaning area through a website','The robot covers the area in a zigzag pattern','Front scoops dig into the sand and lift the waste','Collected waste is dropped into an onboard box'],ar:['المشغّل يحدد منطقة التنظيف من خلال موقع','يغطي الروبوت المنطقة بنمط متعرج','مجارف أمامية تغوص في الرمال وترفع المخلفات','تُفرغ المخلفات في صندوق على الروبوت']},
+ tg:['Website control','Zigzag coverage','Embedded'],vid:'beach-cleaning-robot.mp4'},
+{id:'sign',c:'ai',t:{en:'Sign language to speech',ar:'من لغة الإشارة إلى كلام'},k:{en:'AI and Raspberry Pi',ar:'ذكاء اصطناعي وRaspberry Pi'},
+ d:{en:'People who are deaf or mute are often not understood by those who do not know sign language. This system recognizes their gestures and turns them into words anyone can read or hear.',ar:'كثيرًا ما لا يفهم الناس لغة الإشارة لدى الصم والبكم. يتعرف هذا النظام على الإشارات ويحولها إلى كلمات يقرؤها أو يسمعها الجميع.'},lh:{en:'How it works',ar:'طريقة العمل'},
+ l:{en:['MediaPipe tracks the hand movements of the signer','The system recognizes each gesture and translates it into words','The words are shown on a screen','They are also spoken aloud through a speaker','Runs on a Raspberry Pi'],ar:['MediaPipe يتتبع حركة يدي المتحدث بالإشارة','يتعرف النظام على كل إشارة ويترجمها إلى كلمات','تظهر الكلمات على الشاشة','وتُنطق أيضًا عبر سماعة','يعمل على Raspberry Pi']},
+ tg:['MediaPipe','Raspberry Pi','Computer vision'],vid:'sign-language.mp4'}
 ];
-
-function tags(p){return'<div class="tags" translate="no">'+p.tg.map(function(x){return'<span>'+x+'</span>'}).join('')+'</div>'}
-function lis(p){return p.l.length?(p.lh?'<div style="font-weight:700;margin-top:14px">'+p.lh+'</div>':'')+'<ul class="l">'+p.l.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul>':''}
-function links(p){var h='';if(p.live||p.repo){h='<div class="links">';if(p.live)h+='<a class="btn p" href="'+p.live+'">'+p.ll+'</a>';if(p.repo)h+='<a class="btn" href="'+p.repo+'">Source code</a>';h+='</div>'}
- if(p.priv)h+='<div class="priv">'+(p.note||'Private system with real data. Screenshots only.')+'</div>';return h}
-function media(p){
- var bar=p.live?p.live.replace('https://','').replace(/\/$/,''):(p.vid?'Demo video':(p.im?'Screenshots':'Overview'));
- var h='<div class="win"><div class="bar"><i></i><i></i><i></i><em>'+bar+'</em></div>';
- if(p.im)h+='<div class="shot"><img src="'+I+p.im[0][0]+'.jpg" alt="'+p.im[0][1]+'"></div>'+(p.im.length>1?'<div class="th">'+p.im.map(function(x,i){return'<button type="button" class="'+(i?'':'on')+'" data-s="'+I+x[0]+'.jpg" data-a="'+x[1]+'"><img src="'+I+x[0]+'.jpg" alt="'+x[1]+'" loading="lazy"></button>'}).join('')+'</div>':'');
+var L=(function(){try{var s=localStorage.getItem('ft-lang');if(s)return s}catch(e){}return /^ar/i.test(navigator.language||'')?'ar':'en'})();
+var cat='all',sub='all',dg=document.getElementById('dg');
+function g(o){return typeof o==='string'?o:o[L]}
+function B(s){return L==='ar'?s.replace(/[A-Za-z][A-Za-z0-9 .+#\/-]*[A-Za-z0-9]/g,'<bdi>$&</bdi>'):s}
+function applyStatic(){
+ document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-t]').forEach(function(e){e.textContent=T[e.dataset.t][L]});
+ document.getElementById('lang').textContent=L==='ar'?'English':'عربي';
+ document.title=L==='ar'?'فيوتشر تك | شركة برمجيات وذكاء اصطناعي':'Future Tech | Software and AI company';
+ document.getElementById('focus').innerHTML=FOCUS.map(function(x){return'<span>'+g(x)+'</span>'}).join('');
+ document.getElementById('svc').innerHTML=SV.map(function(x){return'<div class="rv in"><i translate="no">'+x[0]+'</i><h3>'+g(x[1])+'</h3><p>'+B(g(x[2]))+'</p></div>'}).join('');
+ document.getElementById('steps').innerHTML=STEPS.map(function(x,i){return'<div><b>'+(L==='ar'?'الخطوة ':'Step ')+(i+1)+'</b><h3>'+g(x[0])+'</h3><p>'+g(x[1])+'</p></div>'}).join('');
+}
+function tagsH(p){return'<div class="tags" translate="no">'+p.tg.map(function(x){return'<span>'+x+'</span>'}).join('')+'</div>'}
+function lisH(p){var a=p.l[L];return a.length?(p.lh?'<div style="font-weight:700;margin-top:14px">'+g(p.lh)+'</div>':'')+'<ul class="l">'+a.map(function(x){return'<li>'+B(x)+'</li>'}).join('')+'</ul>':''}
+function linksH(p){var h='';if(p.live||p.repo){h='<div class="links">';if(p.live)h+='<a class="btn p" href="'+p.live+'">'+g(p.ll)+'</a>';if(p.repo)h+='<a class="btn" href="'+p.repo+'">'+T.src[L]+'</a>';h+='</div>'}
+ if(p.priv)h+='<div class="priv">'+(p.note?g(p.note):T.privd[L])+'</div>';return h}
+function mediaH(p){
+ var bar=p.live?p.live.replace('https://','').replace(/\/$/,''):(p.vid?T.bar_demo[L]:(p.im?T.bar_shots[L]:T.bar_over[L]));
+ var h='<div class="win"><div class="bar" style="direction:ltr"><i></i><i></i><i></i><em>'+bar+'</em></div>';
+ if(p.im)h+='<div class="shot"><img src="'+I+p.im[0][0]+'.jpg" alt="'+g(p.im[0][1])+'"></div>'+(p.im.length>1?'<div class="th">'+p.im.map(function(x,i){return'<button type="button" class="'+(i?'':'on')+'" data-s="'+I+x[0]+'.jpg" data-a="'+g(x[1])+'"><img src="'+I+x[0]+'.jpg" alt="'+g(x[1])+'" loading="lazy"></button>'}).join('')+'</div>':'');
  else if(p.vid)h+='<div class="shot"><video controls preload="none" playsinline'+(p.poster?' poster="'+I+p.poster+'"':'')+' src="'+V+p.vid+'"></video></div>';
- else if(p.panel)h+='<div class="panel">'+p.panel.map(function(x){return'<div><span>'+x[0]+'</span><b>'+x[1]+'</b></div>'}).join('')+'</div>';
- else h+='<div class="shot" style="background:linear-gradient(135deg,var(--dk),#1546b8);color:#fff"><div class="soon" style="display:block;color:#fff;font:800 24px Sora">'+p.t+'<div style="font:400 14px DM Sans;margin-top:8px;color:#c9d8f7">Private demo on request</div></div></div>';
+ else if(p.panel)h+='<div class="panel">'+p.panel.map(function(x){return'<div><span>'+g(x[0])+'</span><b>'+g(x[1])+'</b></div>'}).join('')+'</div>';
+ else h+='<div class="shot" style="background:linear-gradient(135deg,var(--dk),#1546b8);color:#fff"><div class="soon" style="display:block;color:#fff;font:800 24px Sora">'+g(p.t)+'<div style="font:400 14px DM Sans;margin-top:8px;color:#c9d8f7">'+T.demo[L]+'</div></div></div>';
  return h+'</div>'}
-var feat=P.filter(function(p){return p.g==='products'});
-feat.forEach(function(p){
- document.getElementById('g-products').insertAdjacentHTML('beforeend','<article class="feat rv"><div><div class="kind">'+p.k+'</div><h3>'+p.t+'</h3><p>'+p.d+'</p>'+lis(p)+tags(p)+links(p)+'</div><div class="fm">'+media(p)+'</div></article>')});
-var rest=P.filter(function(p){return p.g!=='products'}),cards=[];
-rest.forEach(function(p,i){
- var m=p.im?'<div class="cm"><img src="'+I+p.im[0][0]+'.jpg" alt="" loading="lazy"></div>':'<div class="cm g"><b translate="no">'+p.t+'</b>'+(p.vid?'<span class="play">Watch demo</span>':'')+'</div>';
- var short=p.d.split('. ')[0].replace(/\.$/,'')+'.';
- var c='<button type="button" class="card rv" data-i="'+i+'">'+m+'<div class="cb"><div class="kind">'+p.k+'</div><h3>'+p.t+'</h3><p>'+short+'</p><span class="more">View details</span></div></button>';
- var tgt=p.g==='iot'||p.g==='automation'?'g-all':'g-systems';
- document.getElementById(tgt).insertAdjacentHTML('beforeend',c)});
-var dg=document.getElementById('dg');
-function closeDg(){var v=dg.querySelector('video');if(v){v.pause();v.removeAttribute('src');v.load()}dg.close();dg.innerHTML=''}
+function cardH(p){
+ var m=p.poster?'<div class="cm"><img src="'+I+p.poster+'" alt="" loading="lazy"><span class="play">'+T.watch[L]+'</span></div>':p.im?'<div class="cm"><img src="'+I+p.im[0][0]+'.jpg" alt="" loading="lazy"></div>':'<div class="cm g"><b>'+g(p.t)+'</b>'+(p.vid?'<span class="play">'+T.watch[L]+'</span>':'')+'</div>';
+ var d=g(p.d),short=L==='ar'?d.split('. ')[0]:d.split('. ')[0].replace(/\.$/,'')+'.';
+ return'<button type="button" class="card" data-id="'+p.id+'">'+m+'<div class="cb"><div class="kind">'+B(g(p.k))+'</div><h3>'+g(p.t)+'</h3><p>'+B(short)+'</p><span class="more">'+T.details[L]+'</span></div></button>'}
+function renderWork(){
+ var tb='<button type="button" class="'+(cat==='all'?'on':'')+'" data-cat="all">'+T.all[L]+'</button>'+CATS.map(function(c){return'<button type="button" class="'+(cat===c.id?'on':'')+'" data-cat="'+c.id+'">'+g(c.n)+'</button>'}).join('');
+ document.getElementById('tabs').innerHTML=tb;
+ var cc=CATS.filter(function(c){return c.id===cat})[0],ch='';
+ if(cc&&cc.subs.length)ch='<button type="button" class="'+(sub==='all'?'on':'')+'" data-sub="all">'+T.all[L]+'</button>'+cc.subs.map(function(s){return'<button type="button" class="'+(sub===s[0]?'on':'')+'" data-sub="'+s[0]+'">'+g(s[1])+'</button>'}).join('');
+ document.getElementById('chips').innerHTML=ch;
+ var items=P.filter(function(p){return p.c!=='ai'&&(cat==='all'||p.c===cat)&&(sub==='all'||p.s===sub)});
+ document.getElementById('grid').innerHTML=items.length?items.map(cardH).join(''):'<div class="empty"><p>'+T.empty_t[L]+'</p><a class="btn p" href="https://wa.me/201207178123?text=Hello%20Future%20Tech%2C%20I%20need%20a%20company%20website">'+T.empty_b[L]+'</a></div>';
+ document.getElementById('g-all').innerHTML=P.filter(function(p){return p.c==='ai'}).map(cardH).join('')}
+function render(){applyStatic();renderWork()}
+function closeDg(){var v=dg.querySelector('video');if(v){v.pause();v.removeAttribute('src');v.load()}if(dg.open)dg.close();dg.innerHTML=''}
 document.addEventListener('click',function(e){
+ var t;
+ if(e.target.closest('#lang')){L=L==='ar'?'en':'ar';try{localStorage.setItem('ft-lang',L)}catch(x){}render();return}
+ if(t=e.target.closest('[data-cat]')){cat=t.dataset.cat;sub='all';renderWork();return}
+ if(t=e.target.closest('[data-sub]')){sub=t.dataset.sub;renderWork();return}
  var c=e.target.closest('.card');
- if(c){var p=rest[+c.dataset.i];dg.innerHTML='<div class="dh"><div><div class="kind">'+p.k+'</div><h3>'+p.t+'</h3></div><button class="x" type="button" aria-label="Close" data-x="1">×</button></div><div class="db"><div><p>'+p.d+'</p>'+lis(p)+tags(p)+links(p)+'</div><div>'+media(p)+'</div></div>';dg.showModal();return}
+ if(c){var p=P.filter(function(x){return x.id===c.dataset.id})[0];dg.innerHTML='<div class="dh"><div><div class="kind">'+g(p.k)+'</div><h3>'+g(p.t)+'</h3></div><button class="x" type="button" aria-label="'+T.close[L]+'" data-x="1">×</button></div><div class="db"><div><p>'+B(g(p.d))+'</p>'+lisH(p)+tagsH(p)+linksH(p)+'</div><div>'+mediaH(p)+'</div></div>';dg.setAttribute('dir',document.documentElement.dir);dg.showModal();return}
  if(e.target.closest('[data-x]')||e.target===dg){closeDg();return}
  var b=e.target.closest('.th button');
  if(b){var m=b.closest('.win').querySelector('.shot img');m.src=b.dataset.s;m.alt=b.dataset.a;b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on')}
 });
 dg.addEventListener('cancel',function(e){e.preventDefault();closeDg()});
-if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});document.querySelectorAll('.rv').forEach(function(e){io.observe(e)})}else{document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')})}
+render();
 </script>
 </body>
 </html>
