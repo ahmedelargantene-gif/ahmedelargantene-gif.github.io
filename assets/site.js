@@ -156,7 +156,7 @@ function g(o){return typeof o==='string'?o:o[L]}
 function B(s){return L==='ar'?s.replace(/[A-Za-z][A-Za-z0-9 .+#\/-]*[A-Za-z0-9]/g,'<bdi>$&</bdi>'):s}
 function applyStatic(){
  document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';
- document.querySelectorAll('[data-t]').forEach(function(e){e.textContent=T[e.dataset.t][L]});
+ document.querySelectorAll('[data-t]').forEach(function(e){var _k=T[e.dataset.t];if(_k)e.textContent=_k[L]});
  $('lang').textContent=L==='ar'?'English':'عربي';
  document.querySelectorAll('nav a').forEach(function(a){if(a.dataset.pg===document.body.dataset.pg)a.classList.add('on')});
  var bt=L==='ar'?'فيوتشر تك':'Future Tech';var pt=document.body.dataset.pt;document.title=pt?T[pt][L]+' | '+bt:(L==='ar'?'فيوتشر تك | شركة برمجيات وذكاء اصطناعي':'Future Tech | Software and AI company');
