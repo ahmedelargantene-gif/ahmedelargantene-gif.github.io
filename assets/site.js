@@ -20,7 +20,7 @@ wy4h:{en:'Support after launch',ar:'دعم بعد الإطلاق'},wy4p:{en:'We 
 st_p:{en:'projects built and launched',ar:'مشروع تم بناؤه وإطلاقه'},st_i:{en:'industries served',ar:'قطاع نخدمه'},st_c:{en:'project categories',ar:'تصنيف للمشاريع'},st_l:{en:'every project ships in both',ar:'كل مشروع بالعربي والإنجليزي'},
 s10n:{en:'09 Contact',ar:'09 تواصل'},ct_h:{en:'Talk to us',ar:'تواصل معنا'},ct_p:{en:'Call, message or follow us. We reply to every message as soon as we can.',ar:'اتصل أو راسلنا أو تابعنا. نرد على كل رسالة في أسرع وقت.'},
 ct_phone_l:{en:'Phone',ar:'الهاتف'},ct_call:{en:'Call now',ar:'اتصل الآن'},ct_wa_v:{en:'Message us directly',ar:'راسلنا مباشرة'},ct_wa_b:{en:'Open WhatsApp',ar:'افتح واتساب'},
-ct_fb_v:{en:'News, projects and updates',ar:'أخبار ومشاريع وتحديثات'},ct_fb_b:{en:'Open Facebook',ar:'افتح فيسبوك'},
+ct_fb_v:{en:'News, projects and updates',ar:'أخبار ومشاريع وتحديثات'},ct_fb_b:{en:'Open Facebook',ar:'افتح فيسبوك'},ct_fl_v:{en:'Hire us on Freelancer',ar:'تعامل معنا على فريلانسر'},ct_fl_b:{en:'Open Freelancer',ar:'افتح فريلانسر'},ct_kf_v:{en:'Hire us on Kafiil',ar:'تعامل معنا على كفيل'},ct_kf_b:{en:'Open Kafiil',ar:'افتح كفيل'},
 ct_loc_l:{en:'Location',ar:'الموقع'},ct_loc_v:{en:'Alexandria, Egypt. We work with clients across Egypt and the Gulf.',ar:'الإسكندرية، مصر. نعمل مع عملاء في مصر والخليج.'},ct_team_l:{en:'Team',ar:'الفريق'},
 
 eyebrow:{en:'Software and AI company in Alexandria, Egypt',ar:'شركة برمجيات وذكاء اصطناعي في الإسكندرية، مصر'},
