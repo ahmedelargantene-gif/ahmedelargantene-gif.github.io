@@ -224,7 +224,7 @@ function renderProject(){
  var el=document.getElementById('proj');if(!el)return;
  var id=(location.search.match(/[?&]id=([\w-]+)/)||[])[1];var p=P.filter(function(x){return x.id===id})[0];
  $('back').textContent=T.back[L];
- if(!p){el.innerHTML='<p>'+T.nf[L]+'</p>';return}
+ if(!p){location.replace('work.html');return}
  document.title=(typeof p.t==='string'?p.t:g(p.t))+' | '+(L==='ar'?'فيوتشر تك':'Future Tech');
  el.innerHTML='<div><div class="kind">'+B(g(p.k))+stH(p)+'</div><h1>'+g(p.t)+'</h1>'+whyH(p)+lisH(p)+tagsH(p)+linksH(p)+'</div><div>'+mediaH(p)+'</div>'}
 function render(){applyStatic();renderTop();renderWork();renderProject()}

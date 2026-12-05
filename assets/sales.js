@@ -30,7 +30,7 @@ var ST={who:{en:'Who it is for',ar:'لمن هذا النظام'},pain:{en:'The p
 function ul(a){return'<ul class="l">'+a.map(function(x){return'<li>'+B(x)+'</li>'}).join('')+'</ul>'}
 function sec(h,b){return'<div style="margin-top:26px"><h3 style="font:800 20px Sora,Cairo,sans-serif;margin:0 0 8px">'+h+'</h3>'+b+'</div>'}
 function renderSell(){var el=document.getElementById('sell');if(!el)return;
- var id=(location.search.match(/[?&]id=([\w-]+)/)||[])[1];var s=SALES[id];if(!s){el.innerHTML='<p>'+T.nf[L]+'</p>';return}
+ var id=(location.search.match(/[?&]id=([\w-]+)/)||[])[1];var s=SALES[id];if(!s){location.replace('work.html');return}
  var p=P.filter(function(x){return x.id===s.p})[0];
  document.title=g(p.t)+' | '+(L==='ar'?'فيوتشر تك':'Future Tech');
  var btns='<div class="links">'+(p.demo?'<a class="btn p" href="'+p.demo+'" target="_blank" rel="noopener">'+T.tryd[L]+'</a>':'')+(p.live?'<a class="btn'+(p.demo?'':' p')+'" href="'+p.live+'" target="_blank" rel="noopener">'+g(p.ll)+'</a>':'')+'<a class="btn" href="'+WA+encodeURIComponent(s.msg)+'" target="_blank" rel="noopener">'+g(ST.ask)+'</a></div>';
