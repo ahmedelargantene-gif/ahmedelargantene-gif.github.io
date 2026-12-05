@@ -29,7 +29,7 @@
   });
 
   window.addEventListener('resize',function(){
-    if(window.innerWidth>900) set(false);
+    if(window.innerWidth>1160) set(false);
   });
 
   /* language switch inside the panel (the header one is hidden on phones) */

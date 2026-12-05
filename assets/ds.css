@@ -430,8 +430,8 @@ footer .fbot{
   .why{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
-/* tablet portrait */
-@media(max-width:900px){
+/* tablet + small laptop: the seven-link row becomes a menu */
+@media(max-width:1160px){
   header.top .hd{height:64px}
   header.top nav{
     position:absolute;top:100%;inset-inline:0;z-index:5;
@@ -449,9 +449,19 @@ footer .fbot{
   .mnav-lang{display:block;padding-top:var(--s3);margin-top:var(--s3);border-top:1px solid var(--line)}
   .mnav-lang .lang{width:100%;height:46px;font-size:var(--t-sm)}
   body.mnav-open{overflow:hidden}
+}
+@media(max-width:900px){
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .focus .w{gap:var(--s4)}
   .focus span + span::before{inset-inline-start:calc(-1 * var(--s4) / 2)}
+}
+/* compact desktop nav, so the row still fits between 1161 and 1330 */
+@media(min-width:1161px) and (max-width:1330px){
+  header.top .hd{gap:var(--s3)}
+  header.top nav a{padding:8px 9px;font-size:13.5px}
+  header.top nav a.on::after{inset-inline:9px}
+  header.top .cta.btn{padding:0 13px}
+  .logo{font-size:15.5px}
 }
 
 /* phone */
