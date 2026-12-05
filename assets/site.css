@@ -428,12 +428,12 @@ header.top .cta.btn.p{min-height:40px;padding:0 18px!important;font-size:14.5px!
 @media(min-width:900px){.ctgrid{grid-template-columns:repeat(6,1fr)}.ctgrid>.ctc{grid-column:span 2}.ctgrid>.ctc:nth-child(4){grid-column:2/span 2}}
 
 /* problem / what it does / what makes it different */
-.why{margin:16px 0 2px;display:grid;gap:14px}
-.why .wlab{display:block;font:800 11px/1 'DM Sans','Cairo',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
-[dir="rtl"] .why .wlab{letter-spacing:0;text-transform:none;font-size:12px}
-.why .wr p{margin:0;font-size:15.5px;line-height:1.6;color:var(--ink)}
-.why .wdf{background:linear-gradient(135deg,var(--acbg),#fff);border:1px solid #c9dcff;border-inline-start:3px solid var(--ac);border-radius:14px;padding:14px 16px}
-.why .wdf .wlab{color:var(--acd)}
-.why .wdf p{margin:0;font-size:15.5px;line-height:1.6;font-weight:700;color:var(--dk)}
-.why.c{gap:10px}.why.c .wr p,.why.c .wdf p{font-size:14.5px;line-height:1.55}
+.wbox{margin:16px 0 2px;display:grid;gap:14px}
+.wbox .wlab{display:block;font:800 11px/1 'DM Sans','Cairo',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+[dir="rtl"] .wbox .wlab{letter-spacing:0;text-transform:none;font-size:12px}
+.wbox .wr p{margin:0;font-size:15.5px;line-height:1.6;color:var(--ink)}
+.wbox .wdf{background:linear-gradient(135deg,var(--acbg),#fff);border:1px solid #c9dcff;border-inline-start:3px solid var(--ac);border-radius:14px;padding:14px 16px}
+.wbox .wdf .wlab{color:var(--acd)}
+.wbox .wdf p{margin:0;font-size:15.5px;line-height:1.6;font-weight:700;color:var(--dk)}
+.wbox.c{gap:10px}.wbox.c .wr p,.wbox.c .wdf p{font-size:14.5px;line-height:1.55}
 .dcb .dp{margin:6px 0 0;font-size:13.5px;line-height:1.5;color:var(--mute)}

@@ -196,7 +196,7 @@ function mediaH(p){
  if(p.vid2)h+='<div style="font-weight:700;margin:14px 0 8px;padding:0 4px">'+g(p.vid2[2])+'</div><div class="shot"><video controls preload="none" playsinline poster="'+I+p.vid2[1]+'" src="'+V+p.vid2[0]+'"></video></div>';
  if(p.vsoon&&!p.vid)h+='<div class="vsl">'+T.vsoon[L]+'</div>';
  return h+'</div>'}
-function whyH(p,c){if(!p.pr&&!p.df)return'';var h='<div class="why'+(c?' c':'')+'">';if(p.pr)h+='<div class="wr"><span class="wlab">'+T.lbl_pr[L]+'</span><p>'+B(g(p.pr))+'</p></div>';if(p.d)h+='<div class="wr"><span class="wlab">'+T.lbl_do[L]+'</span><p>'+B(g(p.d))+'</p></div>';if(p.df)h+='<div class="wdf"><span class="wlab">'+T.lbl_df[L]+'</span><p>'+B(g(p.df))+'</p></div>';return h+'</div>'}
+function whyH(p,c){if(!p.pr&&!p.df)return'';var h='<div class="wbox'+(c?' c':'')+'">';if(p.pr)h+='<div class="wr"><span class="wlab">'+T.lbl_pr[L]+'</span><p>'+B(g(p.pr))+'</p></div>';if(p.d)h+='<div class="wr"><span class="wlab">'+T.lbl_do[L]+'</span><p>'+B(g(p.d))+'</p></div>';if(p.df)h+='<div class="wdf"><span class="wlab">'+T.lbl_df[L]+'</span><p>'+B(g(p.df))+'</p></div>';return h+'</div>'}
 function cardH(p){
  var im0=p.im?p.im.slice().sort(function(a,b){return (b[2]===L)-(a[2]===L)})[0]:null;
  var m=p.poster?'<img src="'+I+p.poster+'" alt="" loading="lazy">':im0?'<img src="'+I+im0[0]+'.jpg" alt="" loading="lazy">':'<b class="gt">'+g(p.t)+'</b>';
