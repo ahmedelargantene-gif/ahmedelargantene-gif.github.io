@@ -415,15 +415,19 @@ footer .fbot{
    responsive
    ============================================================ */
 
+/* small laptop: project page stacks so the copy stays readable */
+@media(max-width:1100px){
+  .proj{grid-template-columns:1fr;gap:var(--s6)}
+  .win{position:static}
+}
+
 /* tablet landscape / small laptop */
-@media(max-width:1024px){
+@media(max-width:960px){
   .hero .w{grid-template-columns:1fr;gap:var(--s7)}
   .hv{order:-1}
   .hv .badge{width:min(220px,52vw)}
   .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
   .why{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .proj{grid-template-columns:1fr;gap:var(--s6)}
-  .win{position:static}
 }
 
 /* tablet portrait */
