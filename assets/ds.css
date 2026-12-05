@@ -479,3 +479,170 @@ footer .fbot{
   header.top .cta.btn{padding:0 12px;font-size:11.5px}
   .logo{font-size:15px}
 }
+
+/* ============================================================
+   v2 — components used by the remaining pages
+   filter tabs, empty state, demo cards, wide rows, steps,
+   contact cards, media fallbacks. Same tokens, same scale.
+   ============================================================ */
+
+/* ---------- filter tabs ---------- */
+.tabs{display:flex;flex-wrap:wrap;gap:var(--s2);margin-bottom:clamp(24px,3vw,36px)}
+.tabs button,.tabs .tabh{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:42px;padding:0 18px;border-radius:var(--r1);
+  border:1px solid var(--line-2);background:var(--white);color:var(--ink-2);
+  font:inherit;font-size:var(--t-sm);font-weight:700;line-height:1;text-decoration:none;cursor:pointer;
+  transition:border-color .16s ease,color .16s ease,background .16s ease,box-shadow .16s ease;
+}
+.tabs button:hover,.tabs .tabh:hover{border-color:var(--ink);color:var(--ink)}
+.tabs button.on{
+  background:var(--ac);border-color:var(--ac);color:#fff;
+  box-shadow:0 1px 2px rgba(11,31,63,.18),0 10px 22px -16px rgba(29,78,216,.9);
+}
+.tabs .tabh{background:var(--ac-tint);border-color:var(--ac-line);color:var(--ac)}
+.tabs .tabh:hover{background:var(--ac-tint);border-color:var(--ac);color:var(--ac-2)}
+
+/* ---------- empty state ---------- */
+.empty{
+  grid-column:1/-1;padding:clamp(30px,4vw,52px);text-align:center;color:var(--mute);
+  background:var(--white);border:1px dashed var(--line-2);border-radius:var(--r4);
+}
+.empty p{font-size:var(--t-lg)}
+.empty .btn{margin-top:var(--s4)}
+
+/* ---------- demo cards ---------- */
+.dm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2vw,26px)}
+.dc{
+  display:flex;flex-direction:column;overflow:hidden;text-decoration:none;color:inherit;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--r4);box-shadow:var(--sh1);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.dc:hover{transform:translateY(-3px);box-shadow:var(--sh2);border-color:var(--line-2)}
+.dcm{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--sand);border-bottom:1px solid var(--line)}
+.dcm img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .5s ease}
+.dc:hover .dcm img{transform:scale(1.02)}
+.dpl{
+  position:absolute;inset-inline-end:12px;bottom:12px;padding:6px 11px;border-radius:100px;
+  background:rgba(255,255,255,.95);color:var(--navy);font-size:12px;font-weight:800;
+  box-shadow:0 8px 18px -12px rgba(15,27,45,.7);
+}
+.dcb{display:flex;flex-direction:column;flex:1;padding:clamp(18px,1.8vw,24px)}
+.dcb h3{margin-top:var(--s2);font-size:var(--t-xl)}
+.dcb .dp{margin-top:var(--s2);color:var(--mute);font-size:var(--t-base);line-height:1.7}
+.dcb .bar2{
+  margin-top:auto;padding-top:var(--s4);color:var(--mute);font-size:var(--t-xs);
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+
+/* ---------- wide rows (robotics, case studies) ---------- */
+.air{
+  display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);gap:clamp(26px,3.5vw,52px);
+  align-items:center;margin-bottom:clamp(18px,2.2vw,26px);padding:clamp(20px,2.6vw,32px);
+  background:var(--white);border:1px solid var(--line);border-radius:var(--r4);box-shadow:var(--sh1);
+}
+.air:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.06fr)}
+.air:nth-child(even) .aim{order:-1}
+.air .win{position:static;box-shadow:0 1px 2px rgba(15,27,45,.05),0 20px 40px -32px rgba(15,27,45,.6)}
+.ait .kind{margin-bottom:var(--s1)}
+.air h3{margin-top:var(--s2);font-size:var(--t-2xl)}
+.air .ad{margin-top:var(--s3)}
+.air .ad b{
+  display:block;margin-top:var(--s3);color:var(--gold);
+  font-size:var(--t-xs);font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+}
+html[dir="rtl"] .air .ad b{letter-spacing:0;text-transform:none;font-size:var(--t-sm)}
+.air .ad b:first-child{margin-top:0}
+.air .ad p{margin-top:var(--s1);color:var(--ink-2);font-size:var(--t-base);line-height:1.75}
+.air ul.l{margin-top:var(--s4)}
+.air .links{margin-top:var(--s5)}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2vw,28px)}
+.steps > div{padding-top:var(--s4);border-top:2px solid var(--ink)}
+.steps b{display:block;color:var(--gold);font-family:var(--font-head);font-size:var(--t-sm);font-weight:800;letter-spacing:.08em}
+html[dir="rtl"] .steps b{font-family:var(--font-ar);letter-spacing:0}
+.steps h3{margin-top:var(--s3);font-size:var(--t-lg)}
+.steps p{margin-top:var(--s2);color:var(--mute);font-size:var(--t-base);line-height:1.7}
+
+/* ---------- contact cards ---------- */
+.ctgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:clamp(18px,2vw,24px)}
+.ctc{
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+  padding:clamp(22px,2.4vw,30px);
+  background:var(--white);border:1px solid var(--line);border-radius:var(--r4);box-shadow:var(--sh1);
+}
+.ctc h3{margin:var(--s4) 0 var(--s1);font-size:var(--t-lg)}
+.ctv{margin-bottom:var(--s5);color:var(--mute);font-size:var(--t-sm)}
+.ctc .btn{width:100%;margin-top:auto}
+.cti{
+  display:grid;place-items:center;width:52px;height:52px;border-radius:var(--r2);
+  background:var(--ac-tint);border:1px solid var(--ac-line);color:var(--ac);
+  font-size:22px;font-weight:800;
+}
+.cti svg{width:26px;height:26px;fill:#25d366}
+.cti.wa{background:#eafaf0;border-color:#c9efd8}
+.cti.fb{background:#eaf1ff;border-color:#cfdefc;color:#1877f2;font-family:var(--font-head);font-size:21px}
+.ctinfo{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.5vw,32px);
+  margin-top:clamp(18px,2vw,24px);padding:clamp(22px,2.6vw,32px);
+  background:var(--white);border:1px solid var(--line);border-radius:var(--r4);box-shadow:var(--sh1);
+}
+.ctinfo h4{margin:0 0 var(--s2);color:var(--gold);font-size:var(--t-xs);font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+html[dir="rtl"] .ctinfo h4{letter-spacing:0;text-transform:none;font-size:var(--t-sm)}
+.ctinfo p{margin:0 0 var(--s1);color:var(--mute);font-size:var(--t-base)}
+.ctinfo .fname{color:var(--ink);font-weight:700}
+
+/* ---------- media fallbacks + small print ---------- */
+.panel{display:grid;gap:var(--s2);padding:var(--s5)}
+.panel > div{
+  display:flex;align-items:center;justify-content:space-between;gap:var(--s3);
+  padding:12px 14px;border:1px solid var(--line);border-radius:var(--r2);
+  background:var(--paper);font-size:var(--t-sm);
+}
+.panel b{color:#17693a;white-space:nowrap}
+.soon{display:none;margin:auto;padding:var(--s5);text-align:center;color:var(--mute)}
+.vsl{
+  margin-top:var(--s3);padding:var(--s3);border:1px dashed var(--line-2);border-radius:var(--r2);
+  text-align:center;color:var(--mute);font-size:var(--t-xs);
+}
+.priv{margin-top:var(--s5);color:var(--mute);font-size:var(--t-sm);line-height:1.7}
+.proj .pd{margin-top:var(--s2);color:var(--mute);font-size:var(--t-base);line-height:1.75}
+
+/* status badge inline (project + row headers) */
+.kind .bdg{
+  position:static;display:inline-block;vertical-align:middle;margin-inline-start:8px;
+  padding:3px 9px;border-radius:5px;background:#e9f7ee;color:#17693a;
+  font-size:11.5px;font-weight:800;letter-spacing:.03em;
+  -webkit-backdrop-filter:none;backdrop-filter:none;
+}
+.kind .bdg.d{background:var(--gold-tint);color:var(--gold)}
+.kind .bdg.v{background:#eef1f6;color:#42506a}
+
+/* ---------- v2 responsive ---------- */
+@media(max-width:1100px){
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:980px){
+  .air,.air:nth-child(even){grid-template-columns:1fr;gap:var(--s5)}
+  .air:nth-child(even) .aim{order:0}
+}
+@media(max-width:960px){
+  .dm{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(min-width:900px){
+  .ctgrid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .ctgrid > .ctc{grid-column:span 2}
+  .ctgrid > .ctc:nth-child(4){grid-column:2 / span 2}
+}
+@media(max-width:899px){
+  .ctgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ctinfo{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .dm,.steps,.ctgrid{grid-template-columns:1fr}
+  .air{padding:var(--s4)}
+  .tabs{gap:6px}
+  .tabs button,.tabs .tabh{min-height:40px;padding:0 14px;font-size:var(--t-xs)}
+  .ctc{padding:var(--s5)}
+}
