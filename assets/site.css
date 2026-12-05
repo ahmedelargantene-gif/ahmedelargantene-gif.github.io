@@ -440,8 +440,9 @@ header.top .cta.btn.p{min-height:40px;padding:0 18px!important;font-size:14.5px!
 
 /* ===== design pass: Arabic type, scale, spacing, contrast, block hierarchy ===== */
 :root{
-  --ink:#0a1730; --mute:#42506b; --line:#d3ddf0; --bg:#f6f9ff; --tint:#eef4ff;
-  --acd:#1d4fd0;
+  --ink:#101c30; --mute:#4a5567; --line:#e6ddcf; --bg:#fbf9f5; --tint:#f7f2ea;
+  --sf:#fff; --ac:#1d4ed8; --acbg:#eaf0ff; --acd:#1a3fae; --dk:#071a45;
+  --gold:#b9822f; --goldbg:#fdf3e2;
 }
 body{font-size:17px;line-height:1.75;color:var(--ink)}
 html[dir="rtl"] body{font-family:'Cairo','DM Sans',system-ui,sans-serif;line-height:1.85}
@@ -513,3 +514,19 @@ ul.l li{font-size:16.5px;line-height:1.65;margin:11px 0}
   body{font-size:16.5px}
   .wbox .wdf p{font-size:16.5px}
 }
+
+/* palette: one accent, gold for small details, warm neutral surfaces */
+section.alt{background:var(--tint);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+header.top{background:rgba(251,249,245,.92);border-bottom:1px solid var(--line)}
+.focus{background:var(--sf);border-bottom:1px solid var(--line)}
+.focus span{background:var(--tint);border:1px solid var(--line)}
+.bdg{background:#eef1f8;color:#22314d}
+.bdg.d{background:var(--goldbg);color:#8a5a00}
+.bdg.v{background:#f1f0ee;color:#55606e}
+.wbox .wdf{background:linear-gradient(135deg,#f2f6ff,#fff);border:1.5px solid #cfdcf5;border-inline-start:4px solid var(--ac)}
+.svc div,.feat,.pc,.dc,.win,.air{background:var(--sf);border-color:var(--line)}
+.shot,.dcm{background:var(--tint)}
+.bar em{background:var(--tint)}
+.tags span{background:var(--acbg);color:var(--acd)}
+.btn{border-color:var(--line);background:var(--sf);color:var(--ink)}
+ul.l li::marker{color:var(--gold)}
