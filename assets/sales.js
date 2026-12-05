@@ -34,7 +34,7 @@ function renderSell(){var el=document.getElementById('sell');if(!el)return;
  var p=P.filter(function(x){return x.id===s.p})[0];
  document.title=g(p.t)+' | '+(L==='ar'?'فيوتشر تك':'Future Tech');
  var btns='<div class="links">'+(p.demo?'<a class="btn p" href="'+p.demo+'" target="_blank" rel="noopener">'+T.tryd[L]+'</a>':'')+(p.live?'<a class="btn'+(p.demo?'':' p')+'" href="'+p.live+'" target="_blank" rel="noopener">'+g(p.ll)+'</a>':'')+'<a class="btn" href="'+WA+encodeURIComponent(s.msg)+'" target="_blank" rel="noopener">'+g(ST.ask)+'</a></div>';
- el.innerHTML='<div><div class="kind">'+B(g(p.k))+'</div><h1>'+g(p.t)+'</h1><p class="pd">'+B(g(p.d))+'</p>'+btns+
+ el.innerHTML='<div><div class="kind">'+B(g(p.k))+'</div><h1>'+g(p.t)+'</h1>'+whyH(p)+btns+
  sec(g(ST.who),'<p class="pd">'+B(g(s.who))+'</p>')+sec(g(ST.pain),ul(s.pain[L]))+sec(g(ST.sol),ul(s.sol[L]))+sec(g(ST.start),'<p class="pd">'+B(g(s.start))+'</p>')+'<div class="priv" style="margin-top:20px">'+g(ST.price)+'</div>'+sec(g(ST.trust),ul(ST.tr[L]))+
  '</div><div>'+mediaH(p)+'</div>';
  $('back').textContent=L==='ar'?'كل الحلول':'All solutions'}
