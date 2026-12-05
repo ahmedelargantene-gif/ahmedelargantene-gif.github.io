@@ -90,7 +90,7 @@ var P=[
  tg:['Multi-company','Reports','Units website'],st:'prod',demo:'https://aqarix-demo.vercel.app',live:'https://aqarix.vercel.app/',ll:{en:'System login',ar:'دخول النظام'},
  lk:[{u:'https://aqarix-site.vercel.app',n:{en:'Units website',ar:'موقع الوحدات'}}],
  vid:'aqarix.mp4',poster:'poster-aqarix.jpg',
- im:[['aq-dash',{en:'Dashboard with sample data',ar:'لوحة التحكم ببيانات تجريبية'}],['aq-units',{en:'Units website',ar:'موقع الوحدات'}],['aq-apply',{en:'Applying for a unit',ar:'طلب على وحدة'}]]},
+ im:[['aq-dash',{en:'Dashboard with sample data',ar:'لوحة التحكم ببيانات تجريبية'}],['aq-props',{en:'Properties and units',ar:'العقارات والوحدات'}],['aq-money',{en:'Accounts and collections',ar:'الحسابات والتحصيل'}]]},
 {id:'aidoctor',c:'apps',s:'health',t:'AI Doctor',k:{en:'Health app with AI assistant',ar:'تطبيق صحي بمساعد ذكي'},
  d:{en:'A mobile health app that helps patients understand their health and reach a doctor quickly. Results are guidance only and never replace a doctor.',ar:'تطبيق صحي يساعد المريض على فهم حالته والوصول إلى طبيب بسرعة. النتائج إرشادية فقط ولا تغني عن الطبيب.'},
  l:{en:['X-ray and lab analysis with a report sent to a doctor','Medical AI assistant and doctors directory','Medicine information, nearby pharmacies and pulse measurement','Health tracking, emergency screen and reports','Admin portal to approve doctors and a doctor portal to review cases'],ar:['تحليل الأشعة والتحاليل مع تقرير يصل للطبيب','مساعد طبي بالذكاء الاصطناعي ودليل الأطباء','معلومات الأدوية وأقرب الصيدليات وقياس النبض','متابعة الصحة وشاشة طوارئ وتقارير','بوابة إدارة لاعتماد الأطباء وبوابة للطبيب لمراجعة الحالات']},
