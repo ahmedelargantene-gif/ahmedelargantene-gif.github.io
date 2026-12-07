@@ -34,7 +34,7 @@ b_work:{en:'See our work',ar:'شاهد أعمالنا'},b_start:{en:'Start a pro
 c_h:{en:'Have a project in mind?',ar:'عندك مشروع في بالك؟'},c_p:{en:'Tell us what your business needs. We reply with a clear plan and price.',ar:'احكِ لنا ما يحتاجه عملك، وسنرد عليك بخطة واضحة وسعر.'},c_b:{en:'Message us on WhatsApp',ar:'راسلنا على واتساب'},
 f_loc:{en:'Alexandria, Egypt',ar:'الإسكندرية، مصر'},f_wa:{en:'WhatsApp',ar:'واتساب'},f_team:{en:'Team:',ar:'فريق العمل:'},
 all:{en:'All',ar:'الكل'},details:{en:'View details',ar:'عرض التفاصيل'},tryd:{en:'Try the demo',ar:'جرب الديمو'},watch:{en:'Watch demo',ar:'شاهد العرض'},src:{en:'Source code',ar:'الكود المصدري'},close:{en:'Close',ar:'إغلاق'},
-st_prod:{en:'Production',ar:'نسخة إنتاج'},st_demo:{en:'Demo (sample data)',ar:'نسخة تجريبية (بيانات وهمية)'},st_both:{en:'Production + demo',ar:'إنتاج + تجريبي'},st_priv:{en:'Private',ar:'خاص'},vsoon:{en:'Video walkthrough: coming soon',ar:'فيديو الشرح: قريبًا'},
+st_prod:{en:'Production',ar:'نسخة إنتاج'},st_demo:{en:'Demo',ar:'نسخة تجريبية'},st_both:{en:'Production + demo',ar:'إنتاج + تجريبي'},st_priv:{en:'Private',ar:'خاص'},vsoon:{en:'Video walkthrough: coming soon',ar:'فيديو الشرح: قريبًا'},
 privd:{en:'Private system with real data. Screenshots only.',ar:'نظام خاص ببيانات حقيقية. لقطات شاشة فقط.'},
 demo:{en:'Private demo on request',ar:'عرض خاص عند الطلب'},
 empty_t:{en:'We build company websites for businesses in every field. Tell us about your company and we will show you a plan and a design.',ar:'نصمم مواقع شركات لمختلف المجالات. احكِ لنا عن شركتك وسنعرض عليك خطة وتصميمًا.'},empty_b:{en:'Ask about a company website',ar:'اسأل عن موقع لشركتك'},
